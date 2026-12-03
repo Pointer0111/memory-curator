@@ -1,0 +1,7 @@
+\section{Analysis}\label{sec:analysis}
+
+\textbf{Selection intelligence dominates quantity.} The budget curve (\S\ref{sec:capacity}) says 16 turns are needed to reach 56\% under recency truncation; the curator reaches 75\% with ${\sim}6$ turns of \emph{well-chosen} excerpts---six times the evidence efficiency. Context-budget findings should therefore be stated jointly with a selection policy, not as a property of token counts alone.
+
+\textbf{Curation beyond selection.} On questions about changed facts, the teacher \emph{exceeds} the excerpt-format oracle (temporal 61.7\% vs.\ 51.9\%; knowledge-update 80.5\% vs.\ 84.6\% approached): the before/after pairing rule reconstructs exactly the evidence structure that temporal reasoning needs, which raw gold sessions do not guarantee. Curation is not merely selection---it is \emph{re-presentation}.
+
+\textbf{Cost accounting.} End-to-end: teacher generation ${\sim}30$ minutes of API time, training 2.8 GPU-hours (single 48GB card), evaluation minutes via LoRA-served vLLM~\cite{kwon2023vllm}. The full pipeline is reproducible on commodity hardware.

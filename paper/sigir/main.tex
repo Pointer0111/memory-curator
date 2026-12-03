@@ -1,0 +1,42 @@
+%% SIGIR 2027 full paper — 章节式结构（每节一个 tex，方便管理）
+%% 最终投稿前在 Overleaf 用最新 ACM 模板重编译。
+\documentclass[sigconf,natbib=true,anonymous=true]{acmart}
+
+\usepackage{booktabs}
+\usepackage{xspace}
+
+\settopmatter{printacmref=false}
+\renewcommand\footnotetextcopyrightpermission[1]{}
+
+%% CCS concepts (SIGIR 必填)
+\ccsdesc[500]{Information systems~Retrieval models and ranking}
+\ccsdesc[300]{Computing methodologies~Natural language processing}
+\ccsdesc[300]{Computing methodologies~Learning to rank}
+\ccsdesc[100]{Computing methodologies~Transfer learning}
+
+\keywords{conversational memory; distillation; context compression; read-time curation; long-term memory; question answering}
+
+\begin{document}
+
+\title{What Does a Memory Curator Buy You? An Anatomy of Read-Time Curation for Conversational Memory}
+
+\author{Anonymous Submission}
+\affiliation{\institution{Anonymous Institution}\city{Anonymous City}\country{Anonymous Country}}
+
+\input{sections/abstract}
+
+\maketitle
+
+\input{sections/intro}
+\input{sections/related}
+\input{sections/method}
+\input{sections/capacity}
+\input{sections/results}
+\input{sections/analysis}
+\input{sections/limitations}
+\input{sections/conclusion}
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+
+\end{document}

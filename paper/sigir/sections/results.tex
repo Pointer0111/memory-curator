@@ -1,0 +1,70 @@
+\section{Attribution, Learnability, and the Re-Presentation Effect}\label{sec:results}
+
+\subsection{Where the Gain Comes From}\label{sec:attribution}
+
+Table~\ref{tab:main} decomposes the pipeline's improvement over full-context reading into its two stages. Of the total $+26.4$pp, the BM25 retrieval stage alone---feeding the top-8 candidate sessions (${\approx}28$K tokens) directly to the reader---delivers $+23.3$pp (0.486 $\rightarrow$ 0.719). The curator's marginal accuracy contribution on top of retrieval is $+3.1$pp (0.719 $\rightarrow$ 0.750), which does not reach significance at $n{=}96$ (paired 95\% CI $[-5.2, +11.5]$pp).
+
+\begin{table}[t]
+\centering
+\caption{Stage-wise decomposition on held-out questions ($n{=}96$, paired; seed s7). The full-context row uses all 500 questions.}
+\label{tab:main}
+\begin{tabular}{lrrr}
+\toprule
+System & Accuracy & $\Delta$ & Reader context \\
+\midrule
+Full history & 48.6\% & --- & ${\sim}110$K tok \\
+BM25 top-8 $\rightarrow$ reader & 71.9\% & $+23.3$ & ${\sim}28$K tok \\
+Curator (4B LoRA) & 75.0\% & $+3.1$\,ns & ${\sim}290$ tok \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The curator's decisive marginal contribution is \emph{efficiency}: ${\sim}100\times$ reader-context compression (28K $\rightarrow$ ${\sim}290$ tokens) at statistically indistinguishable accuracy (the CI excludes only losses larger than 5.2pp), and $370\times$ less context than full-history reading at $+26.4$pp. The practitioner's investment priority is therefore \textbf{retriever first; curator for efficiency}.
+
+\subsection{The Behavior Is Imitation-Learnable, Robustly}\label{sec:learnability}
+
+The curator is a 4B model with a 6.29M-parameter LoRA adapter, trained by plain SFT on \textbf{400 teacher demonstrations} in 2.8 GPU-hours. We validate distillation fidelity across three seeds; because each seed draws a different random test split, we compare the student against its teacher \emph{on the same split} (Table~\ref{tab:seeds}). The apparent cross-seed spread in absolute accuracy (0.646--0.750) tracks test-set difficulty---the teacher's score moves identically---while the student--teacher gap remains at or below 1pp on every seed. \textbf{Exact-parity distillation is not a lucky seed.}
+
+\begin{table}[t]
+\centering
+\caption{Distillation fidelity across three seeds (each on its own 96-question held-out split; teacher and retrieval baseline sliced to the same questions).}
+\label{tab:seeds}
+\begin{tabular}{lrrrr}
+\toprule
+Seed & Student & Teacher & Retrieval-only & Gap \\
+\midrule
+s7 & 0.750 & 0.750 & 0.719 & $+0.000$ \\
+s8 & 0.698 & 0.698 & 0.667 & $+0.000$ \\
+s9 & 0.646 & 0.656 & 0.656 & $-0.010$ \\
+\midrule
+mean $\pm$ s.d. & $0.698 \pm 0.052$ & $0.701$ & $0.681$ & $-0.003$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The message for training methodology: curation does not appear to require reinforcement learning~\cite{zhou2026jitmem,uma2026} or synthetic discriminative supervision~\cite{vernier2026}. Plain imitation of 400 demonstrations transfers the behavior at full fidelity in this regime. The student also inherits the teacher's payload economy (median 1{,}148 characters, 16\% of gold-session length) and per-type profile.
+
+\subsection{Re-Presentation Beats Raw Delivery at Identical Information}\label{sec:repre}
+
+The attribution above bounds the curator's \emph{marginal} contribution over an already-strong retrieval baseline. A separate controlled question is whether the curated form of the evidence itself is worth anything: given \emph{exactly the same information}, does a curated payload beat delivering it raw? We run the teacher with its input restricted to the gold sessions---precisely the information the excerpt-format oracle delivers---and compare the resulting payloads against that oracle on all 500 questions.
+
+\begin{table}[t]
+\centering
+\caption{Same-information comparison (all 500 questions, paired): teacher curating \emph{from the gold sessions only} vs.\ feeding the gold sessions raw (excerpt-format oracle).}
+\label{tab:goldonly}
+\begin{tabular}{lrr}
+\toprule
+Condition & Accuracy & \\
+\midrule
+Gold sessions, raw (oracle) & 0.722 & \\
+\textbf{Gold sessions, curated} & \textbf{0.770} & $+4.8$pp \\
+\bottomrule
+\multicolumn{3}{l}{95\% CI $[+1.0, +8.6]$pp; 57 wins / 33 losses / 410 ties.}
+\end{tabular}
+\end{table}
+
+With information access held fixed, re-presentation---turn selection within sessions, reordering, date headers, before/after pairing---yields a significant $+4.8$pp over raw delivery under the primary judge. The effect concentrates where evidence must be \emph{structured} to be usable: preference questions $+16.7$pp, multi-session $+9.8$pp, temporal reasoning $+6.0$pp; it vanishes on single-session recall ($+1$--$2$pp) and \emph{reverses} on knowledge-update ($-5.1$pp), where the teacher's compression tends to drop the pre-update value. As a byproduct, restricting the teacher to gold sessions \emph{improves} it over full-history access (0.770 vs.\ 0.729): less noise to curate through. We flag that an independent-family 4B judge does not reproduce this premium (\S\ref{sec:limitations}); we therefore present it as a judge-dependent observation rather than an established effect.
+
+\subsection{Transfer Boundary: LongMemEval-M}\label{sec:transfer}
+
+LongMemEval-M quadruples the haystack (${\sim}440$K tokens); BM25 gold recall drops from 0.917 to 0.767, and every component degrades by ${\sim}10$pp on the same held-out questions (student $0.750 \rightarrow 0.646$ zero-shot; teacher $0.750 \rightarrow 0.656$; retrieval-only $0.719 \rightarrow 0.667$). Notably, the curation \emph{accuracy} premium inverts in this regime---the retrieval-only reader slightly outperforms both curators---while the compression value persists. The honest boundary: curation pays accuracy dividends when candidates are reasonably clean (recall ${\geq}0.9$); under noisier retrieval its value is efficiency, not accuracy.

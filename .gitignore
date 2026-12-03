@@ -1,0 +1,6 @@
+﻿runs/*.jsonl
+runs/e0_5/
+data/
+.env
+__pycache__/
+*.pyc

@@ -1,0 +1,165 @@
+%%% -*-BibTeX-*-
+%%% Do NOT edit. File created by BibTeX with style
+%%% ACM-Reference-Format-Journals [18-Jan-2012].
+
+\begin{thebibliography}{11}
+
+%%% ====================================================================
+%%% NOTE TO THE USER: you can override these defaults by providing
+%%% customized versions of any of these macros before the \bibliography
+%%% command.  Each of them MUST provide its own final punctuation,
+%%% except for \shownote{}, \showDOI{}, and \showURL{}.  The latter two
+%%% do not use final punctuation, in order to avoid confusing it with
+%%% the Web address.
+%%%
+%%% To suppress output of a particular field, define its macro to expand
+%%% to an empty string, or better, \unskip, like this:
+%%%
+%%% \newcommand{\showDOI}[1]{\unskip}   % LaTeX syntax
+%%%
+%%% \def \showDOI #1{\unskip}           % plain TeX syntax
+%%%
+%%% ====================================================================
+
+\ifx \showCODEN    \undefined \def \showCODEN     #1{\unskip}     \fi
+\ifx \showDOI      \undefined \def \showDOI       #1{#1}\fi
+\ifx \showISBNx    \undefined \def \showISBNx     #1{\unskip}     \fi
+\ifx \showISBNxiii \undefined \def \showISBNxiii  #1{\unskip}     \fi
+\ifx \showISSN     \undefined \def \showISSN      #1{\unskip}     \fi
+\ifx \showLCCN     \undefined \def \showLCCN      #1{\unskip}     \fi
+\ifx \shownote     \undefined \def \shownote      #1{#1}          \fi
+\ifx \showarticletitle \undefined \def \showarticletitle #1{#1}   \fi
+\ifx \showURL      \undefined \def \showURL       {\relax}        \fi
+% The following commands are used for tagged output and should be
+% invisible to TeX
+\providecommand\bibfield[2]{#2}
+\providecommand\bibinfo[2]{#2}
+\providecommand\natexlab[1]{#1}
+\providecommand\showeprint[2][]{arXiv:#2}
+
+\bibitem[Anonymous(2026a)]%
+        {bml2026}
+\bibfield{author}{\bibinfo{person}{Anonymous}.}
+  \bibinfo{year}{2026}\natexlab{a}.
+\newblock \showarticletitle{Beyond Memory Leaderboards: Budget-Controlled
+  Evaluation of Memory Systems}.
+\newblock \bibinfo{journal}{\emph{arXiv preprint arXiv:2607.16848}}
+  (\bibinfo{year}{2026}).
+\newblock
+
+
+\bibitem[Anonymous(2026b)]%
+        {knowact2026}
+\bibfield{author}{\bibinfo{person}{Anonymous}.}
+  \bibinfo{year}{2026}\natexlab{b}.
+\newblock \showarticletitle{Know It, Act on It: Disentangling Knowing and
+  Acting in Memory-Augmented Assistants}.
+\newblock \bibinfo{journal}{\emph{arXiv preprint arXiv:2607.29433}}
+  (\bibinfo{year}{2026}).
+\newblock
+
+
+\bibitem[Anonymous(2026c)]%
+        {vernier2026}
+\bibfield{author}{\bibinfo{person}{Anonymous}.}
+  \bibinfo{year}{2026}\natexlab{c}.
+\newblock \showarticletitle{Vernier: Read-Time Evidence Selection for Long-Term
+  Conversational Memory}.
+\newblock \bibinfo{journal}{\emph{arXiv preprint arXiv:2611.40954}}
+  (\bibinfo{year}{2026}).
+\newblock
+
+
+\bibitem[Chen et~al\mbox{.}(2026)]%
+        {uma2026}
+\bibfield{author}{\bibinfo{person}{Longxu Chen} {et~al\mbox{.}}}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \showarticletitle{Learning to Remember: A Unified Memory Agent for
+  Long-Term Interaction}. In \bibinfo{booktitle}{\emph{Proceedings of EMNLP}}.
+\newblock
+\newblock
+\shownote{arXiv:2602.18493}.
+
+
+\bibitem[Chhikara et~al\mbox{.}(2025)]%
+        {mem0}
+\bibfield{author}{\bibinfo{person}{Prateek Chhikara}, \bibinfo{person}{Dev
+  Khant}, \bibinfo{person}{Saket Aryan}, \bibinfo{person}{Suryansh Singh},
+  {et~al\mbox{.}}} \bibinfo{year}{2025}\natexlab{}.
+\newblock \showarticletitle{Mem0: Building Production-Ready AI Agents with
+  Scalable Long-Term Memory}.
+\newblock \bibinfo{journal}{\emph{arXiv preprint arXiv:2504.19413}}
+  (\bibinfo{year}{2025}).
+\newblock
+
+
+\bibitem[Hu et~al\mbox{.}(2022)]%
+        {hu2022lora}
+\bibfield{author}{\bibinfo{person}{Edward~J Hu}, \bibinfo{person}{Yelong Shen},
+  \bibinfo{person}{Phillip Wallis}, \bibinfo{person}{Zeyuan Allen-Zhu},
+  \bibinfo{person}{Yuanzhi Li}, \bibinfo{person}{Shean Wang}, {and}
+  \bibinfo{person}{Weizhu Chen}.} \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{LoRA: Low-Rank Adaptation of Large Language
+  Models}. In \bibinfo{booktitle}{\emph{Proceedings of ICLR}}.
+\newblock
+
+
+\bibitem[Kwon et~al\mbox{.}(2023)]%
+        {kwon2023vllm}
+\bibfield{author}{\bibinfo{person}{Woosuk Kwon}, \bibinfo{person}{Zhuohan Li},
+  \bibinfo{person}{Siyuan Zhuang}, \bibinfo{person}{Ying Sheng},
+  \bibinfo{person}{Lianmin Zheng}, \bibinfo{person}{Cody~Hao Yu},
+  \bibinfo{person}{Joseph~E Gonzalez}, \bibinfo{person}{Hao Zhang}, {and}
+  \bibinfo{person}{Ion Stoica}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Efficient Memory Management for Large Language
+  Model Serving with PagedAttention}. In \bibinfo{booktitle}{\emph{Proceedings
+  of SOSP}}.
+\newblock
+
+
+\bibitem[Team(2026)]%
+        {qwen35}
+\bibfield{author}{\bibinfo{person}{Qwen Team}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \showarticletitle{Qwen3.5 Technical Report}.
+\newblock \bibinfo{journal}{\emph{arXiv preprint}} (\bibinfo{year}{2026}).
+\newblock
+
+
+\bibitem[Wu et~al\mbox{.}(2025)]%
+        {wu2025longmemeval}
+\bibfield{author}{\bibinfo{person}{Di Wu}, \bibinfo{person}{Wang Hong},
+  \bibinfo{person}{Yiting Wang}, \bibinfo{person}{Xu Zhang}, {and}
+  \bibinfo{person}{Hongwei Hou}.} \bibinfo{year}{2025}\natexlab{}.
+\newblock \showarticletitle{LongMemEval: Benchmarking Chat Assistants on
+  Long-Term Interactive Memory}. In \bibinfo{booktitle}{\emph{Proceedings of
+  the International Conference on Learning Representations (ICLR)}}.
+\newblock
+\newblock
+\shownote{arXiv:2410.10813}.
+
+
+\bibitem[Wu et~al\mbox{.}(2026)]%
+        {umaharness}
+\bibfield{author}{\bibinfo{person}{Rong Wu}, \bibinfo{person}{Botian Shi},
+  {et~al\mbox{.}}} \bibinfo{year}{2026}\natexlab{}.
+\newblock \showarticletitle{MemHarness: Read-Time Memory Restructuring for
+  Embodied Agents}.
+\newblock \bibinfo{journal}{\emph{arXiv preprint arXiv:2607.28272}}
+  (\bibinfo{year}{2026}).
+\newblock
+
+
+\bibitem[Zhou et~al\mbox{.}(2026)]%
+        {zhou2026jitmem}
+\bibfield{author}{\bibinfo{person}{Yefan Zhou}, \bibinfo{person}{Yang Li},
+  \bibinfo{person}{Zeyu~Leo Liu}, \bibinfo{person}{Semih Yavuz}, {and}
+  \bibinfo{person}{Shafiq Joty}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \showarticletitle{Just-in-Time Memory: Learning to Curate
+  Task-Adaptive Memory for LLM Agents}.
+\newblock \bibinfo{journal}{\emph{arXiv preprint arXiv:2609.27334}}
+  (\bibinfo{year}{2026}).
+\newblock
+
+
+\end{thebibliography}

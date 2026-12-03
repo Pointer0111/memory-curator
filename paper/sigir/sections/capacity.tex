@@ -1,0 +1,26 @@
+\section{The Capacity Map}\label{sec:capacity}
+
+Before training anything, we map the read-side design space on LongMemEval-S (500 questions, ${\sim}110$K-token histories) with the frozen 4B reader.
+
+\begin{table}[t]
+\centering
+\caption{Ceiling ladder on LongMemEval-S ($n{=}500$).}
+\label{tab:ladder}
+\begin{tabular}{lrr}
+\toprule
+Condition & Accuracy & Reader context \\
+\midrule
+No evidence & 7.4\% & 0 \\
+Full history & 48.6\% & ${\sim}110$K tok \\
++2 / +8 distractors w/ gold & 64.4\% / 60.6\% & mixed \\
+Gold sessions (role format) & 68.4\% & gold sessions \\
+Gold sessions (excerpt format) & 72.2\% & gold, text block \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Two readings of Table~\ref{tab:ladder}: the \emph{selection premium} over full-context is $+20$pp even under perfect selection; the format itself contributes $+3.8$pp (excerpt block vs.\ interleaved roles).
+
+\textbf{Budget dose--response (recency truncation).} Keeping the last $K$ turns of gold sessions: $2 \rightarrow 14.0\%$, $4 \rightarrow 21.2\%$, $8 \rightarrow 33.0\%$, $16 \rightarrow 55.8\%$. Under naive truncation, evidence \emph{quantity} is the first-order driver---but see \S\ref{sec:analysis}.
+
+\textbf{Noise dose--response.} Adding $N$ random distractor sessions to gold: mild noise is tolerable ($+2 \rightarrow -4.0$pp), and the $+16$ condition, which forces length truncation, converges to the full-context number (48.8\% vs.\ 48.6\%)---an independent cross-validation of the protocol.

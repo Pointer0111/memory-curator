@@ -1,0 +1,9 @@
+\section{Related Work}\label{sec:related}
+
+\textbf{Memory systems and their read side.} Production memory layers persist extracted facts and retrieve them by similarity~\cite{mem0}; benchmarking regimes include LongMemEval~\cite{wu2025longmemeval} and budget-controlled evaluation~\cite{bml2026}. Know-It-Act-It~\cite{knowact2026} documents a large gap between what memory systems \emph{store} and what they \emph{use}, locating the failure at the read interface---precisely the layer we target.
+
+\textbf{Read-time curation.} JitMem~\cite{zhou2026jitmem} introduced task-adaptive curation at question time in agentic environments, training curators with RL; UMA~\cite{uma2026} trains a single end-to-end policy over memory maintenance and QA; MemHarness~\cite{umaharness} applies the idea to embodied tasks. All operate in tool-use domains with trainable or monolithic components. We bring read-time curation to \emph{conversational} memory, keep the curator \emph{decoupled} (pluggable in front of any retrieval backend), and replace RL with \emph{distillation}.
+
+\textbf{Distillation into small models.} Teacher-to-student SFT is standard for capabilities; applying it to a \emph{curation} behavior---where the output is structured evidence rather than an answer---is the novel step here. Our student imitates payloads, not answers, keeping the answering model frozen and the pipeline modular.
+
+\textbf{Long-context trade-offs.} Budget-controlled evaluation~\cite{bml2026} shows external-memory advantages vanish under matched budgets; our ladder reproduces the full-context penalty (48.6\%) and quantifies the retrieval ($0.486 \rightarrow 0.719$) and curation ($0.719 \rightarrow 0.750$ + $100\times$ compression) decomposition of the total gain.

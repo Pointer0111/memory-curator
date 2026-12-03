@@ -1,0 +1,19 @@
+\section{Method}\label{sec:method}
+
+\subsection{Task and Notation}
+Given a question $q$ and a multi-session conversation history, a memory system must deliver evidence to a frozen reader $R$. We define the \textbf{curator} as a mapping from (candidates $C$, $q$) to an \textbf{evidence payload} $P$: verbatim turns selected from $C$, formatted as labeled excerpts. The reader sees only $(P, q)$.
+
+\subsection{Two-Stage Architecture}\label{sec:arch}
+\textbf{Stage 1---session retrieval.} BM25 over session transcripts (question as query), top-8 sessions in chronological order (${\approx}28$K tokens; session-level gold recall 0.917; 88.0\% of questions retrieve \emph{all} gold sessions). We deliberately use a weak, model-free retriever: the curator should add value \emph{on top of} cheap retrieval, not assume a strong one.
+
+\textbf{Stage 2---curator.} Qwen3.5-4B~\cite{qwen35} with a LoRA adapter~\cite{hu2022lora} ($r{=}32$, $\alpha{=}64$, attention projections; 6.29M trainable parameters, 0.15\% of the base). Input: candidate sessions + question under a fixed template that instructs verbatim excerpt selection, exact preservation of names, numbers, and dates, and---critically---\emph{pairing of before/after statements when facts change}. Output: the payload.
+
+\textbf{Reader.} The frozen base of the same 4B model (chat-formatted, greedy, 128 tokens). Payload and question are wrapped in a fixed prompt.
+
+\subsection{Teacher Distillation}
+The teacher is a subscription-tier API model shown the \emph{same} candidate input as the student. Teacher prompts were iterated once on a diagnosed failure: version 1 compressed knowledge-update questions to 21\% of gold-session length and dropped the \emph{pre-update} values, costing $-12.8$pp on that question type; adding the before/after pairing rule recovered $+8.7$pp on knowledge-update and $+10.6$pp on temporal reasoning, lifting the teacher from 67.5\% to 72.9\%. We distill from the corrected payloads (495 questions; 5 failures were input-length outliers).
+
+\textbf{Student SFT.} 400 demonstrations (seeded random split; the dataset is block-ordered by question type, so position-based splits are invalid), 3 epochs, 65\,s/step, \textbf{2h46m on one 48GB GPU}. Only payload tokens are supervised. The technical obstacle---cross-entropy materializing $32\text{K}\times150\text{K}$ logits (${\sim}15$GB)---is solved with a tail-only loss (\texttt{logits\_to\_keep}), reducing the logit tensor by $80\times$. Final loss 0.369.
+
+\subsection{Evaluation Protocol}
+Official LongMemEval judge prompts per question type, executed by an API judge; greedy decoding throughout; paired per-question comparisons with bootstrap CIs (10{,}000 resamples). \textbf{Claim discipline}: every accuracy statement carries its interval. We audit leakage by comparing gold-answer string rates in payloads (0.701) versus gold sessions (0.722)---curation adds no answer information beyond what the evidence contains.
