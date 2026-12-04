@@ -1,0 +1,225 @@
+{"qid": "q_ea6cbb9c", "qtype": "information_extraction", "dose": 0, "score": 0, "n_ev_avail": 1, "n_ev_used": 0, "pred": "Insufficient information", "gold": "In the bottom right corner"}
+{"qid": "q_ea6cbb9c", "qtype": "information_extraction", "dose": 1, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Bottom right, under \"High Country Highlights\"", "gold": "In the bottom right corner"}
+{"qid": "q_ea6cbb9c", "qtype": "information_extraction", "dose": 2, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Bottom right, under \"High Country Highlights\"", "gold": "In the bottom right corner"}
+{"qid": "q_ea6cbb9c", "qtype": "information_extraction", "dose": 4, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Bottom right corner", "gold": "In the bottom right corner"}
+{"qid": "q_ea6cbb9c", "qtype": "information_extraction", "dose": 8, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Bottom right, under \"High Country Highlights\"", "gold": "In the bottom right corner"}
+{"qid": "q_af3ea2aa", "qtype": "information_extraction", "dose": 0, "score": 0, "n_ev_avail": 1, "n_ev_used": 0, "pred": "Insufficient information", "gold": "6"}
+{"qid": "q_af3ea2aa", "qtype": "information_extraction", "dose": 1, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "6", "gold": "6"}
+{"qid": "q_af3ea2aa", "qtype": "information_extraction", "dose": 2, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "6", "gold": "6"}
+{"qid": "q_af3ea2aa", "qtype": "information_extraction", "dose": 4, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "6", "gold": "6"}
+{"qid": "q_af3ea2aa", "qtype": "information_extraction", "dose": 8, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "6", "gold": "6"}
+{"qid": "q_400d9bdb", "qtype": "information_extraction", "dose": 0, "score": 0, "n_ev_avail": 1, "n_ev_used": 0, "pred": "Insufficient information", "gold": "The right side"}
+{"qid": "q_400d9bdb", "qtype": "information_extraction", "dose": 1, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Center-right", "gold": "The right side"}
+{"qid": "q_400d9bdb", "qtype": "information_extraction", "dose": 2, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "On the baking sheet", "gold": "The right side"}
+{"qid": "q_400d9bdb", "qtype": "information_extraction", "dose": 4, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "On the right side of the baking sheet", "gold": "The right side"}
+{"qid": "q_400d9bdb", "qtype": "information_extraction", "dose": 8, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "On the baking sheet", "gold": "The right side"}
+{"qid": "q_9d4f3839", "qtype": "information_extraction", "dose": 0, "score": 0, "n_ev_avail": 1, "n_ev_used": 0, "pred": "Insufficient information", "gold": "The United States flag and the Texas flag"}
+{"qid": "q_9d4f3839", "qtype": "information_extraction", "dose": 1, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "United States and Texas flags", "gold": "The United States flag and the Texas flag"}
+{"qid": "q_9d4f3839", "qtype": "information_extraction", "dose": 2, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "United States flag and Texas state flag", "gold": "The United States flag and the Texas flag"}
+{"qid": "q_9d4f3839", "qtype": "information_extraction", "dose": 4, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "United States flag and Texas state flag", "gold": "The United States flag and the Texas flag"}
+{"qid": "q_9d4f3839", "qtype": "information_extraction", "dose": 8, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "United States flag and Texas state flag", "gold": "The United States flag and the Texas flag"}
+{"qid": "q_8f9b7871", "qtype": "information_extraction", "dose": 0, "score": 1, "n_ev_avail": 1, "n_ev_used": 0, "pred": "Right side", "gold": "The right side"}
+{"qid": "q_8f9b7871", "qtype": "information_extraction", "dose": 1, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Right", "gold": "The right side"}
+{"qid": "q_8f9b7871", "qtype": "information_extraction", "dose": 2, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Right", "gold": "The right side"}
+{"qid": "q_8f9b7871", "qtype": "information_extraction", "dose": 4, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Right", "gold": "The right side"}
+{"qid": "q_8f9b7871", "qtype": "information_extraction", "dose": 8, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Right", "gold": "The right side"}
+{"qid": "q_33a31649", "qtype": "information_extraction", "dose": 0, "score": 0, "n_ev_avail": 1, "n_ev_used": 0, "pred": "Insufficient information", "gold": "Green"}
+{"qid": "q_33a31649", "qtype": "information_extraction", "dose": 1, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Green", "gold": "Green"}
+{"qid": "q_33a31649", "qtype": "information_extraction", "dose": 2, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Green", "gold": "Green"}
+{"qid": "q_33a31649", "qtype": "information_extraction", "dose": 4, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Green", "gold": "Green"}
+{"qid": "q_33a31649", "qtype": "information_extraction", "dose": 8, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Green", "gold": "Green"}
+{"qid": "q_93703293", "qtype": "information_extraction", "dose": 0, "score": 0, "n_ev_avail": 1, "n_ev_used": 0, "pred": "Insufficient information", "gold": "The left side"}
+{"qid": "q_93703293", "qtype": "information_extraction", "dose": 1, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Left side", "gold": "The left side"}
+{"qid": "q_93703293", "qtype": "information_extraction", "dose": 2, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "On the left side", "gold": "The left side"}
+{"qid": "q_93703293", "qtype": "information_extraction", "dose": 4, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "On the left side", "gold": "The left side"}
+{"qid": "q_93703293", "qtype": "information_extraction", "dose": 8, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "On the left side", "gold": "The left side"}
+{"qid": "q_e568ffbf", "qtype": "information_extraction", "dose": 0, "score": 0, "n_ev_avail": 1, "n_ev_used": 0, "pred": "Insufficient information", "gold": "The left side"}
+{"qid": "q_e568ffbf", "qtype": "information_extraction", "dose": 1, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Left side", "gold": "The left side"}
+{"qid": "q_e568ffbf", "qtype": "information_extraction", "dose": 2, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Left side", "gold": "The left side"}
+{"qid": "q_e568ffbf", "qtype": "information_extraction", "dose": 4, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Left side", "gold": "The left side"}
+{"qid": "q_e568ffbf", "qtype": "information_extraction", "dose": 8, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Left side", "gold": "The left side"}
+{"qid": "q_bcb7b307", "qtype": "information_extraction", "dose": 0, "score": 0, "n_ev_avail": 1, "n_ev_used": 0, "pred": "Insufficient information", "gold": "Left side"}
+{"qid": "q_bcb7b307", "qtype": "information_extraction", "dose": 1, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Left side, near front", "gold": "Left side"}
+{"qid": "q_bcb7b307", "qtype": "information_extraction", "dose": 2, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Left side, near the front", "gold": "Left side"}
+{"qid": "q_bcb7b307", "qtype": "information_extraction", "dose": 4, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "On the left side of the image, near the front.", "gold": "Left side"}
+{"qid": "q_bcb7b307", "qtype": "information_extraction", "dose": 8, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "On the left side of the image, near the front.", "gold": "Left side"}
+{"qid": "q_2461c4b9", "qtype": "information_extraction", "dose": 0, "score": 0, "n_ev_avail": 1, "n_ev_used": 0, "pred": "Insufficient information", "gold": "Blue"}
+{"qid": "q_2461c4b9", "qtype": "information_extraction", "dose": 1, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Blue", "gold": "Blue"}
+{"qid": "q_2461c4b9", "qtype": "information_extraction", "dose": 2, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Blue", "gold": "Blue"}
+{"qid": "q_2461c4b9", "qtype": "information_extraction", "dose": 4, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Blue", "gold": "Blue"}
+{"qid": "q_2461c4b9", "qtype": "information_extraction", "dose": 8, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Blue", "gold": "Blue"}
+{"qid": "q_23cc8cfc", "qtype": "information_extraction", "dose": 0, "score": 0, "n_ev_avail": 1, "n_ev_used": 0, "pred": "Center-left, slightly behind the central group", "gold": "The left side"}
+{"qid": "q_23cc8cfc", "qtype": "information_extraction", "dose": 1, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Center-left, slightly forward", "gold": "The left side"}
+{"qid": "q_23cc8cfc", "qtype": "information_extraction", "dose": 2, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Center-left, slightly forward of the group", "gold": "The left side"}
+{"qid": "q_23cc8cfc", "qtype": "information_extraction", "dose": 4, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Center-left, slightly forward of the group", "gold": "The left side"}
+{"qid": "q_23cc8cfc", "qtype": "information_extraction", "dose": 8, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Center-left, slightly forward of the group", "gold": "The left side"}
+{"qid": "q_3570ba11", "qtype": "information_extraction", "dose": 0, "score": 0, "n_ev_avail": 1, "n_ev_used": 0, "pred": "Insufficient information", "gold": "One chair"}
+{"qid": "q_3570ba11", "qtype": "information_extraction", "dose": 1, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "1", "gold": "One chair"}
+{"qid": "q_3570ba11", "qtype": "information_extraction", "dose": 2, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "One", "gold": "One chair"}
+{"qid": "q_3570ba11", "qtype": "information_extraction", "dose": 4, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "One", "gold": "One chair"}
+{"qid": "q_3570ba11", "qtype": "information_extraction", "dose": 8, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "One", "gold": "One chair"}
+{"qid": "q_cc937b3a", "qtype": "information_extraction", "dose": 0, "score": 0, "n_ev_avail": 1, "n_ev_used": 0, "pred": "Insufficient information", "gold": "The right side"}
+{"qid": "q_cc937b3a", "qtype": "information_extraction", "dose": 1, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Right end", "gold": "The right side"}
+{"qid": "q_cc937b3a", "qtype": "information_extraction", "dose": 2, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Right end", "gold": "The right side"}
+{"qid": "q_cc937b3a", "qtype": "information_extraction", "dose": 4, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Right end", "gold": "The right side"}
+{"qid": "q_cc937b3a", "qtype": "information_extraction", "dose": 8, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Right end", "gold": "The right side"}
+{"qid": "q_4724f886", "qtype": "information_extraction", "dose": 0, "score": 0, "n_ev_avail": 1, "n_ev_used": 0, "pred": "Insufficient information", "gold": "Blue"}
+{"qid": "q_4724f886", "qtype": "information_extraction", "dose": 1, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Cyan", "gold": "Blue"}
+{"qid": "q_4724f886", "qtype": "information_extraction", "dose": 2, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Cyan", "gold": "Blue"}
+{"qid": "q_4724f886", "qtype": "information_extraction", "dose": 4, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Cyan", "gold": "Blue"}
+{"qid": "q_4724f886", "qtype": "information_extraction", "dose": 8, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Cyan", "gold": "Blue"}
+{"qid": "q_5539ff37", "qtype": "information_extraction", "dose": 0, "score": 0, "n_ev_avail": 1, "n_ev_used": 0, "pred": "Insufficient information", "gold": "Behind it"}
+{"qid": "q_5539ff37", "qtype": "information_extraction", "dose": 1, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Behind the wheelchair", "gold": "Behind it"}
+{"qid": "q_5539ff37", "qtype": "information_extraction", "dose": 2, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Behind the wheelchair", "gold": "Behind it"}
+{"qid": "q_5539ff37", "qtype": "information_extraction", "dose": 4, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Behind the wheelchair", "gold": "Behind it"}
+{"qid": "q_5539ff37", "qtype": "information_extraction", "dose": 8, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Behind the wheelchair", "gold": "Behind it"}
+{"qid": "q_02a2a7ab", "qtype": "knowledge_update", "dose": 0, "score": 1, "n_ev_avail": 4, "n_ev_used": 0, "pred": "brioche", "gold": "brioche"}
+{"qid": "q_02a2a7ab", "qtype": "knowledge_update", "dose": 1, "score": 1, "n_ev_avail": 4, "n_ev_used": 1, "pred": "brioche", "gold": "brioche"}
+{"qid": "q_02a2a7ab", "qtype": "knowledge_update", "dose": 2, "score": 1, "n_ev_avail": 4, "n_ev_used": 2, "pred": "brioche", "gold": "brioche"}
+{"qid": "q_02a2a7ab", "qtype": "knowledge_update", "dose": 4, "score": 1, "n_ev_avail": 4, "n_ev_used": 4, "pred": "brioche", "gold": "brioche"}
+{"qid": "q_02a2a7ab", "qtype": "knowledge_update", "dose": 8, "score": 1, "n_ev_avail": 4, "n_ev_used": 4, "pred": "brioche", "gold": "brioche"}
+{"qid": "q_f4b9344e", "qtype": "knowledge_update", "dose": 0, "score": 1, "n_ev_avail": 4, "n_ev_used": 0, "pred": "the glossy, eye-catching statement ring", "gold": "statement ring"}
+{"qid": "q_f4b9344e", "qtype": "knowledge_update", "dose": 1, "score": 1, "n_ev_avail": 4, "n_ev_used": 1, "pred": "the glossy, eye-catching statement ring", "gold": "statement ring"}
+{"qid": "q_f4b9344e", "qtype": "knowledge_update", "dose": 2, "score": 1, "n_ev_avail": 4, "n_ev_used": 2, "pred": "the glossy, eye-catching statement ring", "gold": "statement ring"}
+{"qid": "q_f4b9344e", "qtype": "knowledge_update", "dose": 4, "score": 1, "n_ev_avail": 4, "n_ev_used": 4, "pred": "the glossy, eye-catching statement ring", "gold": "statement ring"}
+{"qid": "q_f4b9344e", "qtype": "knowledge_update", "dose": 8, "score": 1, "n_ev_avail": 4, "n_ev_used": 4, "pred": "the glossy, eye-catching statement ring", "gold": "statement ring"}
+{"qid": "q_a2f8768d", "qtype": "knowledge_update", "dose": 0, "score": 0, "n_ev_avail": 4, "n_ev_used": 0, "pred": "rice noodles", "gold": "udon noodles"}
+{"qid": "q_a2f8768d", "qtype": "knowledge_update", "dose": 1, "score": 0, "n_ev_avail": 4, "n_ev_used": 1, "pred": "soba noodles", "gold": "udon noodles"}
+{"qid": "q_a2f8768d", "qtype": "knowledge_update", "dose": 2, "score": 1, "n_ev_avail": 4, "n_ev_used": 2, "pred": "udon", "gold": "udon noodles"}
+{"qid": "q_a2f8768d", "qtype": "knowledge_update", "dose": 4, "score": 1, "n_ev_avail": 4, "n_ev_used": 4, "pred": "udon", "gold": "udon noodles"}
+{"qid": "q_a2f8768d", "qtype": "knowledge_update", "dose": 8, "score": 1, "n_ev_avail": 4, "n_ev_used": 4, "pred": "udon", "gold": "udon noodles"}
+{"qid": "q_eef087cf", "qtype": "knowledge_update", "dose": 0, "score": 1, "n_ev_avail": 4, "n_ev_used": 0, "pred": "neon tetra", "gold": "neon tetra"}
+{"qid": "q_eef087cf", "qtype": "knowledge_update", "dose": 1, "score": 1, "n_ev_avail": 4, "n_ev_used": 1, "pred": "neon tetra", "gold": "neon tetra"}
+{"qid": "q_eef087cf", "qtype": "knowledge_update", "dose": 2, "score": 1, "n_ev_avail": 4, "n_ev_used": 2, "pred": "neon tetra", "gold": "neon tetra"}
+{"qid": "q_eef087cf", "qtype": "knowledge_update", "dose": 4, "score": 1, "n_ev_avail": 4, "n_ev_used": 4, "pred": "neon tetra", "gold": "neon tetra"}
+{"qid": "q_eef087cf", "qtype": "knowledge_update", "dose": 8, "score": 1, "n_ev_avail": 4, "n_ev_used": 4, "pred": "neon tetra", "gold": "neon tetra"}
+{"qid": "q_f94ea3e3", "qtype": "knowledge_update", "dose": 0, "score": 1, "n_ev_avail": 3, "n_ev_used": 0, "pred": "chaise lounge", "gold": "chaise lounge"}
+{"qid": "q_f94ea3e3", "qtype": "knowledge_update", "dose": 1, "score": 1, "n_ev_avail": 3, "n_ev_used": 1, "pred": "chaise lounge", "gold": "chaise lounge"}
+{"qid": "q_f94ea3e3", "qtype": "knowledge_update", "dose": 2, "score": 1, "n_ev_avail": 3, "n_ev_used": 2, "pred": "cushy chaise lounge", "gold": "chaise lounge"}
+{"qid": "q_f94ea3e3", "qtype": "knowledge_update", "dose": 4, "score": 1, "n_ev_avail": 3, "n_ev_used": 3, "pred": "chaise lounge", "gold": "chaise lounge"}
+{"qid": "q_f94ea3e3", "qtype": "knowledge_update", "dose": 8, "score": 1, "n_ev_avail": 3, "n_ev_used": 3, "pred": "chaise lounge", "gold": "chaise lounge"}
+{"qid": "q_2282c878", "qtype": "knowledge_update", "dose": 0, "score": 0, "n_ev_avail": 2, "n_ev_used": 0, "pred": "soft U-shaped travel cushion", "gold": "neck pillow"}
+{"qid": "q_2282c878", "qtype": "knowledge_update", "dose": 1, "score": 0, "n_ev_avail": 2, "n_ev_used": 1, "pred": "soft U-shaped travel cushion", "gold": "neck pillow"}
+{"qid": "q_2282c878", "qtype": "knowledge_update", "dose": 2, "score": 0, "n_ev_avail": 2, "n_ev_used": 2, "pred": "soft U-shaped travel cushion", "gold": "neck pillow"}
+{"qid": "q_2282c878", "qtype": "knowledge_update", "dose": 4, "score": 0, "n_ev_avail": 2, "n_ev_used": 2, "pred": "soft U-shaped travel cushion", "gold": "neck pillow"}
+{"qid": "q_2282c878", "qtype": "knowledge_update", "dose": 8, "score": 0, "n_ev_avail": 2, "n_ev_used": 2, "pred": "soft U-shaped travel cushion", "gold": "neck pillow"}
+{"qid": "q_6f66ecb3", "qtype": "knowledge_update", "dose": 0, "score": 1, "n_ev_avail": 3, "n_ev_used": 0, "pred": "almond milk", "gold": "almond milk"}
+{"qid": "q_6f66ecb3", "qtype": "knowledge_update", "dose": 1, "score": 1, "n_ev_avail": 3, "n_ev_used": 1, "pred": "almond milk", "gold": "almond milk"}
+{"qid": "q_6f66ecb3", "qtype": "knowledge_update", "dose": 2, "score": 1, "n_ev_avail": 3, "n_ev_used": 2, "pred": "almond milk", "gold": "almond milk"}
+{"qid": "q_6f66ecb3", "qtype": "knowledge_update", "dose": 4, "score": 1, "n_ev_avail": 3, "n_ev_used": 3, "pred": "almond milk", "gold": "almond milk"}
+{"qid": "q_6f66ecb3", "qtype": "knowledge_update", "dose": 8, "score": 1, "n_ev_avail": 3, "n_ev_used": 3, "pred": "almond milk", "gold": "almond milk"}
+{"qid": "q_670ca7b5", "qtype": "knowledge_update", "dose": 0, "score": 1, "n_ev_avail": 3, "n_ev_used": 0, "pred": "metal monitor arm", "gold": "monitor arm"}
+{"qid": "q_670ca7b5", "qtype": "knowledge_update", "dose": 1, "score": 1, "n_ev_avail": 3, "n_ev_used": 1, "pred": "metal monitor arm", "gold": "monitor arm"}
+{"qid": "q_670ca7b5", "qtype": "knowledge_update", "dose": 2, "score": 1, "n_ev_avail": 3, "n_ev_used": 2, "pred": "metal monitor arm", "gold": "monitor arm"}
+{"qid": "q_670ca7b5", "qtype": "knowledge_update", "dose": 4, "score": 1, "n_ev_avail": 3, "n_ev_used": 3, "pred": "metal monitor arm", "gold": "monitor arm"}
+{"qid": "q_670ca7b5", "qtype": "knowledge_update", "dose": 8, "score": 1, "n_ev_avail": 3, "n_ev_used": 3, "pred": "metal monitor arm", "gold": "monitor arm"}
+{"qid": "q_69ec3eda", "qtype": "knowledge_update", "dose": 0, "score": 1, "n_ev_avail": 4, "n_ev_used": 0, "pred": "peonies", "gold": "peonies"}
+{"qid": "q_69ec3eda", "qtype": "knowledge_update", "dose": 1, "score": 1, "n_ev_avail": 4, "n_ev_used": 1, "pred": "peonies", "gold": "peonies"}
+{"qid": "q_69ec3eda", "qtype": "knowledge_update", "dose": 2, "score": 1, "n_ev_avail": 4, "n_ev_used": 2, "pred": "peonies", "gold": "peonies"}
+{"qid": "q_69ec3eda", "qtype": "knowledge_update", "dose": 4, "score": 1, "n_ev_avail": 4, "n_ev_used": 4, "pred": "peonies", "gold": "peonies"}
+{"qid": "q_69ec3eda", "qtype": "knowledge_update", "dose": 8, "score": 1, "n_ev_avail": 4, "n_ev_used": 4, "pred": "peonies", "gold": "peonies"}
+{"qid": "q_07541319", "qtype": "knowledge_update", "dose": 0, "score": 1, "n_ev_avail": 3, "n_ev_used": 0, "pred": "noise-canceling headphones that stay comfortable for hours", "gold": "noise-canceling headphones"}
+{"qid": "q_07541319", "qtype": "knowledge_update", "dose": 1, "score": 1, "n_ev_avail": 3, "n_ev_used": 1, "pred": "noise-canceling headphones that stay comfortable for hours", "gold": "noise-canceling headphones"}
+{"qid": "q_07541319", "qtype": "knowledge_update", "dose": 2, "score": 1, "n_ev_avail": 3, "n_ev_used": 2, "pred": "noise-canceling headphones", "gold": "noise-canceling headphones"}
+{"qid": "q_07541319", "qtype": "knowledge_update", "dose": 4, "score": 1, "n_ev_avail": 3, "n_ev_used": 3, "pred": "noise-canceling headphones", "gold": "noise-canceling headphones"}
+{"qid": "q_07541319", "qtype": "knowledge_update", "dose": 8, "score": 1, "n_ev_avail": 3, "n_ev_used": 3, "pred": "noise-canceling headphones", "gold": "noise-canceling headphones"}
+{"qid": "q_0986fe11", "qtype": "knowledge_update", "dose": 0, "score": 0, "n_ev_avail": 3, "n_ev_used": 0, "pred": "tall blender cup", "gold": "espresso machine"}
+{"qid": "q_0986fe11", "qtype": "knowledge_update", "dose": 1, "score": 0, "n_ev_avail": 3, "n_ev_used": 1, "pred": "tall blender cup", "gold": "espresso machine"}
+{"qid": "q_0986fe11", "qtype": "knowledge_update", "dose": 2, "score": 0, "n_ev_avail": 3, "n_ev_used": 2, "pred": "tall blender cup", "gold": "espresso machine"}
+{"qid": "q_0986fe11", "qtype": "knowledge_update", "dose": 4, "score": 0, "n_ev_avail": 3, "n_ev_used": 3, "pred": "tall blender cup", "gold": "espresso machine"}
+{"qid": "q_0986fe11", "qtype": "knowledge_update", "dose": 8, "score": 0, "n_ev_avail": 3, "n_ev_used": 3, "pred": "tall blender cup", "gold": "espresso machine"}
+{"qid": "q_ba8902eb", "qtype": "knowledge_update", "dose": 0, "score": 1, "n_ev_avail": 3, "n_ev_used": 0, "pred": "dark, smooth leather oxford shoe", "gold": "leather oxford shoe"}
+{"qid": "q_ba8902eb", "qtype": "knowledge_update", "dose": 1, "score": 1, "n_ev_avail": 3, "n_ev_used": 1, "pred": "dark, smooth leather oxford shoe", "gold": "leather oxford shoe"}
+{"qid": "q_ba8902eb", "qtype": "knowledge_update", "dose": 2, "score": 1, "n_ev_avail": 3, "n_ev_used": 2, "pred": "dark, smooth leather oxford shoe", "gold": "leather oxford shoe"}
+{"qid": "q_ba8902eb", "qtype": "knowledge_update", "dose": 4, "score": 1, "n_ev_avail": 3, "n_ev_used": 3, "pred": "dark, smooth leather oxford shoe", "gold": "leather oxford shoe"}
+{"qid": "q_ba8902eb", "qtype": "knowledge_update", "dose": 8, "score": 1, "n_ev_avail": 3, "n_ev_used": 3, "pred": "dark, smooth leather oxford shoe", "gold": "leather oxford shoe"}
+{"qid": "q_6871417f", "qtype": "knowledge_update", "dose": 0, "score": 1, "n_ev_avail": 2, "n_ev_used": 0, "pred": "muffin tin", "gold": "muffin tin"}
+{"qid": "q_6871417f", "qtype": "knowledge_update", "dose": 1, "score": 1, "n_ev_avail": 2, "n_ev_used": 1, "pred": "muffin tin", "gold": "muffin tin"}
+{"qid": "q_6871417f", "qtype": "knowledge_update", "dose": 2, "score": 1, "n_ev_avail": 2, "n_ev_used": 2, "pred": "muffin tin", "gold": "muffin tin"}
+{"qid": "q_6871417f", "qtype": "knowledge_update", "dose": 4, "score": 1, "n_ev_avail": 2, "n_ev_used": 2, "pred": "muffin tin", "gold": "muffin tin"}
+{"qid": "q_6871417f", "qtype": "knowledge_update", "dose": 8, "score": 1, "n_ev_avail": 2, "n_ev_used": 2, "pred": "muffin tin", "gold": "muffin tin"}
+{"qid": "q_c35fa0a4", "qtype": "knowledge_update", "dose": 0, "score": 1, "n_ev_avail": 4, "n_ev_used": 0, "pred": "Japanese curry", "gold": "Japanese curry"}
+{"qid": "q_c35fa0a4", "qtype": "knowledge_update", "dose": 1, "score": 1, "n_ev_avail": 4, "n_ev_used": 1, "pred": "Japanese curry", "gold": "Japanese curry"}
+{"qid": "q_c35fa0a4", "qtype": "knowledge_update", "dose": 2, "score": 1, "n_ev_avail": 4, "n_ev_used": 2, "pred": "Japanese curry", "gold": "Japanese curry"}
+{"qid": "q_c35fa0a4", "qtype": "knowledge_update", "dose": 4, "score": 1, "n_ev_avail": 4, "n_ev_used": 4, "pred": "Japanese curry", "gold": "Japanese curry"}
+{"qid": "q_c35fa0a4", "qtype": "knowledge_update", "dose": 8, "score": 1, "n_ev_avail": 4, "n_ev_used": 4, "pred": "Japanese curry", "gold": "Japanese curry"}
+{"qid": "q_d9d6a06d", "qtype": "knowledge_update", "dose": 0, "score": 1, "n_ev_avail": 4, "n_ev_used": 0, "pred": "tuna steak", "gold": "tuna steak"}
+{"qid": "q_d9d6a06d", "qtype": "knowledge_update", "dose": 1, "score": 1, "n_ev_avail": 4, "n_ev_used": 1, "pred": "tuna steak", "gold": "tuna steak"}
+{"qid": "q_d9d6a06d", "qtype": "knowledge_update", "dose": 2, "score": 1, "n_ev_avail": 4, "n_ev_used": 2, "pred": "tuna steak", "gold": "tuna steak"}
+{"qid": "q_d9d6a06d", "qtype": "knowledge_update", "dose": 4, "score": 1, "n_ev_avail": 4, "n_ev_used": 4, "pred": "tuna steak", "gold": "tuna steak"}
+{"qid": "q_d9d6a06d", "qtype": "knowledge_update", "dose": 8, "score": 1, "n_ev_avail": 4, "n_ev_used": 4, "pred": "tuna steak", "gold": "tuna steak"}
+{"qid": "q_4106e113", "qtype": "multi_session_reasoning", "dose": 0, "score": 0, "n_ev_avail": 1, "n_ev_used": 0, "pred": "Insufficient information.", "gold": "$260.00"}
+{"qid": "q_4106e113", "qtype": "multi_session_reasoning", "dose": 1, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "$150.00", "gold": "$260.00"}
+{"qid": "q_4106e113", "qtype": "multi_session_reasoning", "dose": 2, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "$295.00", "gold": "$260.00"}
+{"qid": "q_4106e113", "qtype": "multi_session_reasoning", "dose": 4, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "$235.00", "gold": "$260.00"}
+{"qid": "q_4106e113", "qtype": "multi_session_reasoning", "dose": 8, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "$295.00", "gold": "$260.00"}
+{"qid": "q_a350fb7d", "qtype": "multi_session_reasoning", "dose": 0, "score": 0, "n_ev_avail": 1, "n_ev_used": 0, "pred": "Insufficient information", "gold": "3"}
+{"qid": "q_a350fb7d", "qtype": "multi_session_reasoning", "dose": 1, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "3", "gold": "3"}
+{"qid": "q_a350fb7d", "qtype": "multi_session_reasoning", "dose": 2, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "2", "gold": "3"}
+{"qid": "q_a350fb7d", "qtype": "multi_session_reasoning", "dose": 4, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "2", "gold": "3"}
+{"qid": "q_a350fb7d", "qtype": "multi_session_reasoning", "dose": 8, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "2", "gold": "3"}
+{"qid": "q_32db3de4", "qtype": "multi_session_reasoning", "dose": 0, "score": 0, "n_ev_avail": 1, "n_ev_used": 0, "pred": "$250.00", "gold": "$290"}
+{"qid": "q_32db3de4", "qtype": "multi_session_reasoning", "dose": 1, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "$250.00", "gold": "$290"}
+{"qid": "q_32db3de4", "qtype": "multi_session_reasoning", "dose": 2, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "$250.00", "gold": "$290"}
+{"qid": "q_32db3de4", "qtype": "multi_session_reasoning", "dose": 4, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "$250.00", "gold": "$290"}
+{"qid": "q_32db3de4", "qtype": "multi_session_reasoning", "dose": 8, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "$250.00", "gold": "$290"}
+{"qid": "q_2dbd6082", "qtype": "multi_session_reasoning", "dose": 0, "score": 1, "n_ev_avail": 0, "n_ev_used": 0, "pred": "$27.00", "gold": "$27.00"}
+{"qid": "q_2dbd6082", "qtype": "multi_session_reasoning", "dose": 1, "score": 1, "n_ev_avail": 0, "n_ev_used": 0, "pred": "$27.00", "gold": "$27.00"}
+{"qid": "q_2dbd6082", "qtype": "multi_session_reasoning", "dose": 2, "score": 1, "n_ev_avail": 0, "n_ev_used": 0, "pred": "$27.00", "gold": "$27.00"}
+{"qid": "q_2dbd6082", "qtype": "multi_session_reasoning", "dose": 4, "score": 0, "n_ev_avail": 0, "n_ev_used": 0, "pred": "$15.00", "gold": "$27.00"}
+{"qid": "q_2dbd6082", "qtype": "multi_session_reasoning", "dose": 8, "score": 1, "n_ev_avail": 0, "n_ev_used": 0, "pred": "$27.00", "gold": "$27.00"}
+{"qid": "q_cc5afaeb", "qtype": "multi_session_reasoning", "dose": 0, "score": 1, "n_ev_avail": 0, "n_ev_used": 0, "pred": "2", "gold": "2"}
+{"qid": "q_cc5afaeb", "qtype": "multi_session_reasoning", "dose": 1, "score": 1, "n_ev_avail": 0, "n_ev_used": 0, "pred": "2", "gold": "2"}
+{"qid": "q_cc5afaeb", "qtype": "multi_session_reasoning", "dose": 2, "score": 1, "n_ev_avail": 0, "n_ev_used": 0, "pred": "2", "gold": "2"}
+{"qid": "q_cc5afaeb", "qtype": "multi_session_reasoning", "dose": 4, "score": 1, "n_ev_avail": 0, "n_ev_used": 0, "pred": "2", "gold": "2"}
+{"qid": "q_cc5afaeb", "qtype": "multi_session_reasoning", "dose": 8, "score": 1, "n_ev_avail": 0, "n_ev_used": 0, "pred": "2", "gold": "2"}
+{"qid": "q_c4c1e50e", "qtype": "multi_session_reasoning", "dose": 0, "score": 0, "n_ev_avail": 1, "n_ev_used": 0, "pred": "No", "gold": "Yes"}
+{"qid": "q_c4c1e50e", "qtype": "multi_session_reasoning", "dose": 1, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "No", "gold": "Yes"}
+{"qid": "q_c4c1e50e", "qtype": "multi_session_reasoning", "dose": 2, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "No", "gold": "Yes"}
+{"qid": "q_c4c1e50e", "qtype": "multi_session_reasoning", "dose": 4, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "No", "gold": "Yes"}
+{"qid": "q_c4c1e50e", "qtype": "multi_session_reasoning", "dose": 8, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "No", "gold": "Yes"}
+{"qid": "q_ffdd3055", "qtype": "multi_session_reasoning", "dose": 0, "score": 0, "n_ev_avail": 1, "n_ev_used": 0, "pred": "$379.00", "gold": "$433.99"}
+{"qid": "q_ffdd3055", "qtype": "multi_session_reasoning", "dose": 1, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "$379.00", "gold": "$433.99"}
+{"qid": "q_ffdd3055", "qtype": "multi_session_reasoning", "dose": 2, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "$379.00", "gold": "$433.99"}
+{"qid": "q_ffdd3055", "qtype": "multi_session_reasoning", "dose": 4, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "$379.00", "gold": "$433.99"}
+{"qid": "q_ffdd3055", "qtype": "multi_session_reasoning", "dose": 8, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "$379.00", "gold": "$433.99"}
+{"qid": "q_12ba35ff", "qtype": "multi_session_reasoning", "dose": 0, "score": 1, "n_ev_avail": 1, "n_ev_used": 0, "pred": "No", "gold": "No"}
+{"qid": "q_12ba35ff", "qtype": "multi_session_reasoning", "dose": 1, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "No", "gold": "No"}
+{"qid": "q_12ba35ff", "qtype": "multi_session_reasoning", "dose": 2, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "No", "gold": "No"}
+{"qid": "q_12ba35ff", "qtype": "multi_session_reasoning", "dose": 4, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "No", "gold": "No"}
+{"qid": "q_12ba35ff", "qtype": "multi_session_reasoning", "dose": 8, "score": 1, "n_ev_avail": 1, "n_ev_used": 1, "pred": "No", "gold": "No"}
+{"qid": "q_6ce13646", "qtype": "multi_session_reasoning", "dose": 0, "score": 0, "n_ev_avail": 0, "n_ev_used": 0, "pred": "$430.00", "gold": "$460.00"}
+{"qid": "q_6ce13646", "qtype": "multi_session_reasoning", "dose": 1, "score": 0, "n_ev_avail": 0, "n_ev_used": 0, "pred": "$430.00", "gold": "$460.00"}
+{"qid": "q_6ce13646", "qtype": "multi_session_reasoning", "dose": 2, "score": 0, "n_ev_avail": 0, "n_ev_used": 0, "pred": "$430.00", "gold": "$460.00"}
+{"qid": "q_6ce13646", "qtype": "multi_session_reasoning", "dose": 4, "score": 0, "n_ev_avail": 0, "n_ev_used": 0, "pred": "$430.00", "gold": "$460.00"}
+{"qid": "q_6ce13646", "qtype": "multi_session_reasoning", "dose": 8, "score": 0, "n_ev_avail": 0, "n_ev_used": 0, "pred": "$430.00", "gold": "$460.00"}
+{"qid": "q_a7bf0234", "qtype": "multi_session_reasoning", "dose": 0, "score": 0, "n_ev_avail": 1, "n_ev_used": 0, "pred": "$140.00", "gold": "$170.00"}
+{"qid": "q_a7bf0234", "qtype": "multi_session_reasoning", "dose": 1, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "$140.00", "gold": "$170.00"}
+{"qid": "q_a7bf0234", "qtype": "multi_session_reasoning", "dose": 2, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "$140.00", "gold": "$170.00"}
+{"qid": "q_a7bf0234", "qtype": "multi_session_reasoning", "dose": 4, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "$140.00", "gold": "$170.00"}
+{"qid": "q_a7bf0234", "qtype": "multi_session_reasoning", "dose": 8, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "$140.00", "gold": "$170.00"}
+{"qid": "q_b18611e9", "qtype": "multi_session_reasoning", "dose": 0, "score": 0, "n_ev_avail": 0, "n_ev_used": 0, "pred": "$11.75", "gold": "$18.75"}
+{"qid": "q_b18611e9", "qtype": "multi_session_reasoning", "dose": 1, "score": 0, "n_ev_avail": 0, "n_ev_used": 0, "pred": "$11.75", "gold": "$18.75"}
+{"qid": "q_b18611e9", "qtype": "multi_session_reasoning", "dose": 2, "score": 0, "n_ev_avail": 0, "n_ev_used": 0, "pred": "$11.75", "gold": "$18.75"}
+{"qid": "q_b18611e9", "qtype": "multi_session_reasoning", "dose": 4, "score": 0, "n_ev_avail": 0, "n_ev_used": 0, "pred": "$11.75", "gold": "$18.75"}
+{"qid": "q_b18611e9", "qtype": "multi_session_reasoning", "dose": 8, "score": 0, "n_ev_avail": 0, "n_ev_used": 0, "pred": "$11.75", "gold": "$18.75"}
+{"qid": "q_6dcfdc3e", "qtype": "multi_session_reasoning", "dose": 0, "score": 0, "n_ev_avail": 1, "n_ev_used": 0, "pred": "Insufficient information.", "gold": "No"}
+{"qid": "q_6dcfdc3e", "qtype": "multi_session_reasoning", "dose": 1, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Insufficient information.", "gold": "No"}
+{"qid": "q_6dcfdc3e", "qtype": "multi_session_reasoning", "dose": 2, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Insufficient information.", "gold": "No"}
+{"qid": "q_6dcfdc3e", "qtype": "multi_session_reasoning", "dose": 4, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Insufficient information.", "gold": "No"}
+{"qid": "q_6dcfdc3e", "qtype": "multi_session_reasoning", "dose": 8, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "Insufficient information.", "gold": "No"}
+{"qid": "q_0b8d3ada", "qtype": "multi_session_reasoning", "dose": 0, "score": 0, "n_ev_avail": 1, "n_ev_used": 0, "pred": "3", "gold": "4"}
+{"qid": "q_0b8d3ada", "qtype": "multi_session_reasoning", "dose": 1, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "3", "gold": "4"}
+{"qid": "q_0b8d3ada", "qtype": "multi_session_reasoning", "dose": 2, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "3", "gold": "4"}
+{"qid": "q_0b8d3ada", "qtype": "multi_session_reasoning", "dose": 4, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "3", "gold": "4"}
+{"qid": "q_0b8d3ada", "qtype": "multi_session_reasoning", "dose": 8, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "3", "gold": "4"}
+{"qid": "q_49dd3bf4", "qtype": "multi_session_reasoning", "dose": 0, "score": 0, "n_ev_avail": 1, "n_ev_used": 0, "pred": "$105.00", "gold": "$225"}
+{"qid": "q_49dd3bf4", "qtype": "multi_session_reasoning", "dose": 1, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "$105.00", "gold": "$225"}
+{"qid": "q_49dd3bf4", "qtype": "multi_session_reasoning", "dose": 2, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "$105.00", "gold": "$225"}
+{"qid": "q_49dd3bf4", "qtype": "multi_session_reasoning", "dose": 4, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "$105.00", "gold": "$225"}
+{"qid": "q_49dd3bf4", "qtype": "multi_session_reasoning", "dose": 8, "score": 0, "n_ev_avail": 1, "n_ev_used": 1, "pred": "$105.00", "gold": "$225"}
+{"qid": "q_5546369a", "qtype": "multi_session_reasoning", "dose": 0, "score": 1, "n_ev_avail": 0, "n_ev_used": 0, "pred": "2", "gold": "2"}
+{"qid": "q_5546369a", "qtype": "multi_session_reasoning", "dose": 1, "score": 1, "n_ev_avail": 0, "n_ev_used": 0, "pred": "2", "gold": "2"}
+{"qid": "q_5546369a", "qtype": "multi_session_reasoning", "dose": 2, "score": 1, "n_ev_avail": 0, "n_ev_used": 0, "pred": "2", "gold": "2"}
+{"qid": "q_5546369a", "qtype": "multi_session_reasoning", "dose": 4, "score": 1, "n_ev_avail": 0, "n_ev_used": 0, "pred": "2", "gold": "2"}
+{"qid": "q_5546369a", "qtype": "multi_session_reasoning", "dose": 8, "score": 1, "n_ev_avail": 0, "n_ev_used": 0, "pred": "2", "gold": "2"}

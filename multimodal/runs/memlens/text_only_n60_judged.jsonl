@@ -1,0 +1,60 @@
+{"qid": "q_4106e113", "qtype": "multi_session_reasoning", "qsub": "arithmetic", "pred": "Insufficient information.", "gold": "$260.00", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_a350fb7d", "qtype": "multi_session_reasoning", "qsub": "counting", "pred": "2", "gold": "3", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_32db3de4", "qtype": "multi_session_reasoning", "qsub": "arithmetic", "pred": "$250.00", "gold": "$290", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_2dbd6082", "qtype": "multi_session_reasoning", "qsub": "arithmetic", "pred": "Insufficient information.", "gold": "$27.00", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_cc5afaeb", "qtype": "multi_session_reasoning", "qsub": "counting", "pred": "3", "gold": "2", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_c4c1e50e", "qtype": "multi_session_reasoning", "qsub": "entity_resolution", "pred": "Insufficient information.", "gold": "Yes", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_ffdd3055", "qtype": "multi_session_reasoning", "qsub": "arithmetic", "pred": "$349.00", "gold": "$433.99", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_12ba35ff", "qtype": "multi_session_reasoning", "qsub": "entity_resolution", "pred": "No", "gold": "No", "score": 1, "n_img": 0, "ev_chars": 60000, "llm_score": 1}
+{"qid": "q_6ce13646", "qtype": "multi_session_reasoning", "qsub": "arithmetic", "pred": "Insufficient information.", "gold": "$460.00", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_a7bf0234", "qtype": "multi_session_reasoning", "qsub": "arithmetic", "pred": "$85.00", "gold": "$170.00", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_b18611e9", "qtype": "multi_session_reasoning", "qsub": "arithmetic", "pred": "$5.25", "gold": "$18.75", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_6dcfdc3e", "qtype": "multi_session_reasoning", "qsub": "entity_resolution", "pred": "Insufficient information.", "gold": "No", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_0b8d3ada", "qtype": "multi_session_reasoning", "qsub": "counting", "pred": "3", "gold": "4", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_49dd3bf4", "qtype": "multi_session_reasoning", "qsub": "arithmetic", "pred": "$165.00", "gold": "$225", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_5546369a", "qtype": "multi_session_reasoning", "qsub": "counting", "pred": "2", "gold": "2", "score": 1, "n_img": 0, "ev_chars": 60000, "llm_score": 1}
+{"qid": "q_19011868", "qtype": "temporal_reasoning", "qsub": "order_ranking", "pred": "(5)(1)(8)(2)(3)(6)(7)(4)", "gold": "(5)(8)(1)(6)(2)(7)(4)(3)", "score": 1, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_349043cd", "qtype": "temporal_reasoning", "qsub": "order_ranking", "pred": "(4)(5)(2)(1)(8)(3)(7)(6)", "gold": "(5)(4)(2)(1)(8)(3)(7)(6)", "score": 1, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_62b45ea3", "qtype": "temporal_reasoning", "qsub": "order_ranking", "pred": "(1)(2)(5)(7)(3)(6)(4)(8)", "gold": "(2)(3)(1)(6)(4)(5)(7)(8)", "score": 1, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_aabae080", "qtype": "temporal_reasoning", "qsub": "order_ranking", "pred": "(3)(7)(6)(5)(8)(4)(1)(2)", "gold": "(3)(7)(6)(5)(8)(4)(1)(2)", "score": 1, "n_img": 0, "ev_chars": 60000, "llm_score": 1}
+{"qid": "q_5cb00245", "qtype": "temporal_reasoning", "qsub": "order_ranking", "pred": "(5)(1)(4)(6)(2)(8)(7)(3)", "gold": "(5)(4)(1)(6)(2)(8)(7)(3)", "score": 1, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_2d905ab9", "qtype": "temporal_reasoning", "qsub": "order_ranking", "pred": "(6)(2)(4)(1)(8)(3)(5)(7)", "gold": "(6)(2)(5)(1)(3)(4)(8)(7)", "score": 1, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_043b3ad3", "qtype": "temporal_reasoning", "qsub": "order_ranking", "pred": "(7)(1)(3)(8)(2)(4)(5)(6)", "gold": "(7)(8)(2)(3)(4)(5)(6)(1)", "score": 1, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_37d32eab", "qtype": "temporal_reasoning", "qsub": "order_ranking", "pred": "(5)(6)(3)(7)(8)(2)(1)(4)", "gold": "(5)(6)(3)(7)(8)(2)(1)(4)", "score": 1, "n_img": 0, "ev_chars": 60000, "llm_score": 1}
+{"qid": "q_1a6592a1", "qtype": "temporal_reasoning", "qsub": "order_ranking", "pred": "(3)(8)(4)(7)(6)(2)(1)(5)", "gold": "(3)(8)(4)(7)(6)(2)(1)(5)", "score": 1, "n_img": 0, "ev_chars": 60000, "llm_score": 1}
+{"qid": "q_3d9ea341", "qtype": "temporal_reasoning", "qsub": "order_ranking", "pred": "(1)(6)(2)(7)(3)(4)(8)(5)", "gold": "(1)(7)(2)(3)(4)(8)(5)(6)", "score": 1, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_f15580d3", "qtype": "temporal_reasoning", "qsub": "order_ranking", "pred": "(1)(8)(7)(2)(3)(4)(5)(6)", "gold": "(1)(8)(7)(2)(3)(4)(5)(6)", "score": 1, "n_img": 0, "ev_chars": 60000, "llm_score": 1}
+{"qid": "q_caa4569b", "qtype": "temporal_reasoning", "qsub": "order_ranking", "pred": "(4)(5)(6)(3)(8)(2)(1)(7)", "gold": "(4)(5)(1)(6)(3)(8)(2)(7)", "score": 1, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_b717d13a", "qtype": "temporal_reasoning", "qsub": "order_ranking", "pred": "(5)(2)(8)(4)(7)(6)(1)(3)", "gold": "(5)(2)(8)(4)(7)(1)(6)(3)", "score": 1, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_0e4fbbcc", "qtype": "temporal_reasoning", "qsub": "order_ranking", "pred": "(1)(2)(3)(5)(7)(4)(8)(6)", "gold": "(1)(2)(7)(3)(4)(8)(5)(6)", "score": 1, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_c6078c6a", "qtype": "temporal_reasoning", "qsub": "order_ranking", "pred": "(7)(4)(5)(1)(6)(2)(3)(8)", "gold": "(4)(6)(8)(1)(3)(5)(7)(2)", "score": 1, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_02a2a7ab", "qtype": "knowledge_update", "qsub": "knowledge_update", "pred": "Challah", "gold": "brioche", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_f4b9344e", "qtype": "knowledge_update", "qsub": "knowledge_update", "pred": "Insufficient information.", "gold": "statement ring", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_a2f8768d", "qtype": "knowledge_update", "qsub": "knowledge_update", "pred": "rice noodles", "gold": "udon noodles", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_eef087cf", "qtype": "knowledge_update", "qsub": "knowledge_update", "pred": "Insufficient information.", "gold": "neon tetra", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_f94ea3e3", "qtype": "knowledge_update", "qsub": "knowledge_update", "pred": "The armchair", "gold": "chaise lounge", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_2282c878", "qtype": "knowledge_update", "qsub": "knowledge_update", "pred": "soft U-shaped travel cushion", "gold": "neck pillow", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_6f66ecb3", "qtype": "knowledge_update", "qsub": "knowledge_update", "pred": "almond milk", "gold": "almond milk", "score": 1, "n_img": 0, "ev_chars": 60000, "llm_score": 1}
+{"qid": "q_670ca7b5", "qtype": "knowledge_update", "qsub": "knowledge_update", "pred": "laptop riser", "gold": "monitor arm", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_69ec3eda", "qtype": "knowledge_update", "qsub": "knowledge_update", "pred": "dahlias", "gold": "peonies", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_07541319", "qtype": "knowledge_update", "qsub": "knowledge_update", "pred": "Noise-canceling headphones with wide, padded headbands and deep, oval earcups made of breathable materials.", "gold": "noise-canceling headphones", "score": 1, "n_img": 0, "ev_chars": 60000, "llm_score": 1}
+{"qid": "q_0986fe11", "qtype": "knowledge_update", "qsub": "knowledge_update", "pred": "food processor", "gold": "espresso machine", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_ba8902eb", "qtype": "knowledge_update", "qsub": "knowledge_update", "pred": "suede loafer", "gold": "leather oxford shoe", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_6871417f", "qtype": "knowledge_update", "qsub": "knowledge_update", "pred": "loaf pan", "gold": "muffin tin", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_c35fa0a4", "qtype": "knowledge_update", "qsub": "knowledge_update", "pred": "Insufficient information.", "gold": "Japanese curry", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_d9d6a06d", "qtype": "knowledge_update", "qsub": "knowledge_update", "pred": "Insufficient information.", "gold": "tuna steak", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_ea6cbb9c", "qtype": "information_extraction", "qsub": "previnfo", "pred": "Top right corner", "gold": "In the bottom right corner", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_af3ea2aa", "qtype": "information_extraction", "qsub": "previnfo", "pred": "Six", "gold": "6", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 1}
+{"qid": "q_400d9bdb", "qtype": "information_extraction", "qsub": "previnfo", "pred": "Insufficient information", "gold": "The right side", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_9d4f3839", "qtype": "information_extraction", "qsub": "previnfo", "pred": "Insufficient information.", "gold": "The United States flag and the Texas flag", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_8f9b7871", "qtype": "information_extraction", "qsub": "previnfo", "pred": "Right side", "gold": "The right side", "score": 1, "n_img": 0, "ev_chars": 60000, "llm_score": 1}
+{"qid": "q_33a31649", "qtype": "information_extraction", "qsub": "previnfo", "pred": "Insufficient information.", "gold": "Green", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_93703293", "qtype": "information_extraction", "qsub": "previnfo", "pred": "To the left of the walkway", "gold": "The left side", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 1}
+{"qid": "q_e568ffbf", "qtype": "information_extraction", "qsub": "previnfo", "pred": "The left side", "gold": "The left side", "score": 1, "n_img": 0, "ev_chars": 60000, "llm_score": 1}
+{"qid": "q_bcb7b307", "qtype": "information_extraction", "qsub": "previnfo", "pred": "Insufficient information.", "gold": "Left side", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_2461c4b9", "qtype": "information_extraction", "qsub": "previnfo", "pred": "Insufficient information.", "gold": "Blue", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_23cc8cfc", "qtype": "information_extraction", "qsub": "previnfo", "pred": "Upper right quadrant", "gold": "The left side", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_3570ba11", "qtype": "information_extraction", "qsub": "previnfo", "pred": "Insufficient information.", "gold": "One chair", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_cc937b3a", "qtype": "information_extraction", "qsub": "previnfo", "pred": "Insufficient information.", "gold": "The right side", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 0}
+{"qid": "q_4724f886", "qtype": "information_extraction", "qsub": "previnfo", "pred": "Blue", "gold": "Blue", "score": 1, "n_img": 0, "ev_chars": 60000, "llm_score": 1}
+{"qid": "q_5539ff37", "qtype": "information_extraction", "qsub": "previnfo", "pred": "Behind the wheelchair", "gold": "Behind it", "score": 0, "n_img": 0, "ev_chars": 60000, "llm_score": 1}

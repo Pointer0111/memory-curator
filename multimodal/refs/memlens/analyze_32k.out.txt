@@ -1,0 +1,212 @@
+﻿n_records 789
+top_level_keys(coverage) {'question_id': 789, 'question_type': 789, 'question': 789, 'answer': 789, 'question_date': 789, 'haystack_dates': 789, 'haystack_session_ids': 789, 'haystack_sessions': 789, 'answer_session_ids': 789, 'question_subtype': 789}
+turn_keys {'role': 97446, 'content': 97446, 'images': 97446, 'has_answer': 5851}
+has_answer_value_dist {'None': 91595, 'True': 5851}
+image_ref_keys {'file': 10035, 'image_url': 10035, 'blip_caption': 10035}
+question_id_unique 789
+
+== question_type ==
+  information_extraction      246  31.2%
+  temporal_reasoning          194  24.6%
+  multi_session_reasoning     143  18.1%
+  knowledge_update            116  14.7%
+  answer_refusal               90  11.4%
+
+== 答案形态 ==
+  free_form                                      570  72.2%
+  choice_letter                                   91  11.5%
+  insufficient_information                        90  11.4%
+  yes_no                                          38  4.8%
+== 按题型 x 答案形态 ==
+  multi_session_reasoning: {'free_form': 106, 'yes_no': 37}
+  temporal_reasoning: {'free_form': 103, 'choice_letter': 91}
+  knowledge_update: {'free_form': 116}
+  information_extraction: {'free_form': 245, 'yes_no': 1}
+  answer_refusal: {'insufficient_information': 90}
+
+-- choice_letter 样例 --
+   ('q_fdad9705', 'temporal_reasoning', 'Which of the following two durations is longer?\n*Duration 1:* The time I spent with the NutriPeak Nutrition.\n*Duration 2:* The time I spent with the BlendIt Pro Blender.\nA. Duration 1 is longer.\nB. Duration 2 is longer.\nAnswer with "A" or "B" only.', 'A')
+   ('q_73f71c82', 'temporal_reasoning', 'Which of the following two durations is longer?\n*Duration 1:* The time I spent on Miller Hall.\n*Duration 2:* The time I spent on Music Festival Job.\nA. Duration 1 is longer.\nB. Duration 2 is longer.\nAnswer with "A" or "B" only.', 'B')
+   ('q_54eb6fed', 'temporal_reasoning', 'Which of the following two durations is longer?\n*Duration 1:* The time I spent on pop-up food stall.\n*Duration 2:* The time I spent traveling.\nA. Duration 1 is longer.\nB. Duration 2 is longer.\nAnswer with "A" or "B" only.', 'B')
+   ('q_05ce68f7', 'temporal_reasoning', 'Which of the following two durations is longer?\n*Duration 1:* The time I spent with the Esjan Mountain.\n*Duration 2:* The time I spent unpacking my belongings.\nA. Duration 1 is longer.\nB. Duration 2 is longer.\nAnswer with "A" or "B" only.', 'B')
+   ('q_d7976e86', 'temporal_reasoning', 'Which of the following two durations is longer?\n*Duration 1:* The time I spent at Swiss Museum of Transport.\n*Duration 2:* The time I spent setting up the equipment.\nA. Duration 1 is longer.\nB. Duration 2 is longer.\nAnswer with "A" or "B" only.', 'B')
+   ('q_2c638260', 'temporal_reasoning', 'Which of the following two durations is longer?\n*Duration 1:* The time I spent with the ceramic teapot.\n*Duration 2:* The time I spent with the café corner.\nA. Duration 1 is longer.\nB. Duration 2 is longer.\nAnswer with "A" or "B" only.', 'A')
+   ('q_6106948a', 'temporal_reasoning', 'Which of the following two durations is longer?\n*Duration 1:* The time I spent with the Darling Harbour.\n*Duration 2:* The time I spent with the Opal Card.\nA. Duration 1 is longer.\nB. Duration 2 is longer.\nAnswer with "A" or "B" only.', 'A')
+   ('q_eee48cae', 'temporal_reasoning', 'Which of the following two durations is longer?\n*Duration 1:* The time I spent in the apprenticeship.\n*Duration 2:* The time I spent in the position.\nA. Duration 1 is longer.\nB. Duration 2 is longer.\nAnswer with "A" or "B" only.', 'B')
+   ('q_dabcd173', 'temporal_reasoning', ' two durations is longer?\n*Duration 1:* The period from starting my touring career until my final Indie Concert.\n*Duration 2:* The time spent on my short-term vocal training course.\nA. Duration 1 is longer.\nB. Duration 2 is longer.\nAnswer with "A" or "B" only.', 'A')
+   ('q_a37b52c3', 'temporal_reasoning', 'Which of the following two durations is longer?\n*Duration 1:* The time I spent on culinary mentorship program.\n*Duration 2:* The time I spent on youth nutrition drive.\nA. Duration 1 is longer.\nB. Duration 2 is longer.\nAnswer with "A" or "B" only.', 'A')
+   ('q_fef9bfe3', 'temporal_reasoning', 'Which of the following two durations is longer?\n*Duration 1:* The time I spent with the Marine Drive.\n*Duration 2:* The time I spent with the Leopold Cafe.\nA. Duration 1 is longer.\nB. Duration 2 is longer.\nAnswer with "A" or "B" only.', 'A')
+   ('q_ac4ab944', 'temporal_reasoning', 'Which of the following two durations is longer?\n*Duration 1:* The time spent on the Glasgow project.\n*Duration 2:* The time spent on the design certification.\nA. Duration 1 is longer.\nB. Duration 2 is longer.\nAnswer with "A" or "B" only.', 'B')
+-- yes/no 样例 --
+   ('q_c4c1e50e', 'multi_session_reasoning', 'Is the cat in Mark and Jenny\'s 5-year anniversary post named Mittens?\nAnswer with "Yes" or "No" only.', 'Yes')
+   ('q_12ba35ff', 'multi_session_reasoning', 'Based on the tweets and my observations, is my vehicle, Bluebird, subject to the recall mentioned by @Woolworths_SA?\nAnswer with "Yes" or "No" only.', 'No')
+   ('q_6dcfdc3e', 'multi_session_reasoning', 'Based on my research and the footage, would it be safe for my new kitten if I brought home a cutting of the specific trailing plant seen in the background of my cafe B-roll?\nAnswer with "Yes" or "No" only.', 'No')
+   ('q_01bd08d0', 'multi_session_reasoning', 'Did the cat named after a crypto creator knock over the phone displaying the Binance alert?\nAnswer with "Yes" or "No" only.', 'Yes')
+   ('q_40e70969', 'multi_session_reasoning', 'Based on the photo my roommate sent while I was at the airport, should I tell them to water that specific plant today?\nAnswer with "Yes" or "No" only.', 'Yes')
+   ('q_10d17702', 'multi_session_reasoning', 'Does Barnaby\'s carrier currently have all the tags required by the gate agent?\nAnswer with "Yes" or "No" only.', 'No')
+
+answer 字符数: median=9 mean=10.6 max=113
+answer 词数分布: {1: 485, 2: 191, 3: 83, 4: 9, 5: 6, 6: 15}
+
+== 历史结构（32K 档；按题型：中位数 [p10,p90]）==
+
+  [information_extraction] n=246
+    n_sess         median=     12.0  p10=     11.0  p90=     14.0  min=    10.0 max=     18.0
+    n_turns        median=    118.0  p10=    103.0  p90=    129.0  min=    81.0 max=    143.0
+    turns_per_sess median=      9.4  p10=      8.2  p90=     10.5  min=     6.7 max=     12.5
+    n_img          median=     13.0  p10=     11.0  p90=     15.0  min=     8.0 max=     19.0
+    needle         median=      9.0  p10=      6.0  p90=     13.0  min=     3.0 max=     15.0
+    n_ans_sess     median=      1.0  p10=      1.0  p90=      1.0  min=     1.0 max=      1.0
+    ha_in          median=      1.0  p10=      1.0  p90=      1.0  min=     1.0 max=      1.0
+    ha_img         median=      4.0  p10=      2.0  p90=      6.0  min=     1.0 max=      7.0
+    ev_imgs        median=      4.0  p10=      2.0  p90=      6.0  min=     1.0 max=      7.0
+    chars          median= 108135.0  p10= 101736.0  p90= 114060.0  min= 96702.0 max= 118958.0
+    has_answer_turns_outside_answer_sessions: total=1594  questions_with_any=246
+    questions_with_0_has_answer_turn=0  with_0_answer_sessions=0
+    evidence_has_image (>=1 has_answer turn with image): 246/246 = 100.0%
+
+  [multi_session_reasoning] n=143
+    n_sess         median=     12.0  p10=     11.0  p90=     14.0  min=    10.0 max=     18.0
+    n_turns        median=    119.0  p10=    110.0  p90=    127.0  min=    96.0 max=    136.0
+    turns_per_sess median=      9.8  p10=      8.6  p90=     10.6  min=     7.3 max=     12.4
+    n_img          median=     12.0  p10=     10.0  p90=     14.0  min=     9.0 max=     16.0
+    needle         median=     10.0  p10=      8.0  p90=     12.0  min=     5.0 max=     13.0
+    n_ans_sess     median=      6.0  p10=      3.0  p90=      8.0  min=     3.0 max=      8.0
+    ha_in          median=      6.0  p10=      3.0  p90=      8.0  min=     3.0 max=      8.0
+    ha_img         median=      2.0  p10=      1.0  p90=      4.0  min=     0.0 max=      6.0
+    ev_imgs        median=      2.0  p10=      1.0  p90=      4.0  min=     0.0 max=      6.0
+    chars          median= 118343.0  p10= 111329.0  p90= 123653.0  min=105410.0 max= 128396.0
+    has_answer_turns_outside_answer_sessions: total=532  questions_with_any=142
+    questions_with_0_has_answer_turn=0  with_0_answer_sessions=0
+    evidence_has_image (>=1 has_answer turn with image): 135/143 = 94.4%
+
+  [temporal_reasoning] n=194
+    n_sess         median=     13.0  p10=     11.0  p90=     15.0  min=    10.0 max=     19.0
+    n_turns        median=    124.0  p10=    111.0  p90=    136.0  min=    81.0 max=    156.0
+    turns_per_sess median=      9.6  p10=      8.1  p90=     10.8  min=     7.2 max=     12.9
+    n_img          median=     13.0  p10=     11.0  p90=     15.0  min=     9.0 max=     18.0
+    needle         median=     11.0  p10=      8.0  p90=     13.0  min=     4.0 max=     16.0
+    n_ans_sess     median=      4.0  p10=      1.0  p90=      8.0  min=     1.0 max=      8.0
+    ha_in          median=      4.0  p10=      1.0  p90=      8.0  min=     1.0 max=      8.0
+    ha_img         median=      3.0  p10=      2.0  p90=      5.0  min=     1.0 max=      7.0
+    ev_imgs        median=      3.0  p10=      2.0  p90=      5.0  min=     1.0 max=      7.0
+    chars          median= 113314.5  p10= 105928.0  p90= 121657.0  min= 98832.0 max= 132443.0
+    has_answer_turns_outside_answer_sessions: total=1018  questions_with_any=193
+    questions_with_0_has_answer_turn=0  with_0_answer_sessions=0
+    evidence_has_image (>=1 has_answer turn with image): 194/194 = 100.0%
+
+  [knowledge_update] n=116
+    n_sess         median=     12.0  p10=     11.0  p90=     15.0  min=    10.0 max=     17.0
+    n_turns        median=    122.0  p10=    110.0  p90=    132.0  min=    95.0 max=    138.0
+    turns_per_sess median=      9.7  p10=      8.1  p90=     10.4  min=     7.1 max=     11.5
+    n_img          median=     15.0  p10=     14.0  p90=     17.0  min=    12.0 max=     19.0
+    needle         median=     13.0  p10=     11.0  p90=     15.0  min=     7.0 max=     17.0
+    n_ans_sess     median=      4.0  p10=      4.0  p90=      4.0  min=     4.0 max=      4.0
+    ha_in          median=      4.0  p10=      4.0  p90=      4.0  min=     4.0 max=      4.0
+    ha_img         median=      6.0  p10=      4.0  p90=      7.0  min=     1.0 max=      9.0
+    ev_imgs        median=      6.0  p10=      4.0  p90=      7.0  min=     1.0 max=      9.0
+    chars          median= 111817.0  p10= 105872.0  p90= 116196.0  min= 97080.0 max= 119509.0
+    has_answer_turns_outside_answer_sessions: total=562  questions_with_any=116
+    questions_with_0_has_answer_turn=0  with_0_answer_sessions=0
+    evidence_has_image (>=1 has_answer turn with image): 116/116 = 100.0%
+
+  [answer_refusal] n=90
+    n_sess         median=     19.0  p10=     16.0  p90=     22.0  min=    13.0 max=     27.0
+    n_turns        median=    152.0  p10=    136.0  p90=    166.0  min=    92.0 max=    187.0
+    turns_per_sess median=      8.0  p10=      7.0  p90=      8.9  min=     6.4 max=     10.1
+    n_img          median=      8.0  p10=      7.0  p90=     10.0  min=     6.0 max=     11.0
+    needle         median=      6.5  p10=      4.0  p90=      9.0  min=     3.0 max=     11.0
+    n_ans_sess     median=      0.0  p10=      0.0  p90=      0.0  min=     0.0 max=      0.0
+    ha_in          median=      0.0  p10=      0.0  p90=      0.0  min=     0.0 max=      0.0
+    ha_img         median=      0.0  p10=      0.0  p90=      0.0  min=     0.0 max=      0.0
+    ev_imgs        median=      0.0  p10=      0.0  p90=      0.0  min=     0.0 max=      0.0
+    chars          median= 118986.0  p10= 113654.0  p90= 122939.0  min= 98167.0 max= 125769.0
+    has_answer_turns_outside_answer_sessions: total=0  questions_with_any=0
+    questions_with_0_has_answer_turn=90  with_0_answer_sessions=90
+    evidence_has_image (>=1 has_answer turn with image): 0/90 = 0.0%
+
+== 参考答案(规范化后)是否为某个 has_answer 轮【文本】的子串 ==
+  information_extraction     yes= 39 no=207  (16% 文本直出)
+  multi_session_reasoning    yes= 56 no= 87  (39% 文本直出)
+  temporal_reasoning         yes= 91 no=103  (47% 文本直出)
+  knowledge_update           yes=114 no=  2  (98% 文本直出)
+
+== answer_refusal ==
+  answer 取值: {'Insufficient information': 90}
+  n_answer_session_ids 分布: {0: 90}
+  has_answer 轮数分布: {0: 90}
+== knowledge_update ==
+  含 old_answer 字段: 0 / 116
+  含 question_subtype 字段: 789 / 789
+
+== 会话复用 ==
+  distinct session ids: 5998  使用次数分布: {1: 3651, 2: 1151, 10: 21, 3: 655, 4: 325, 5: 111, 9: 12, 6: 47, 8: 9, 7: 16}
+  haystack_dates 非时间升序的问题数: 442 / 789
+  证据会话相对位置(首证据): median=0.21 p10=0.04 p90=0.77
+
+== 每题型 1 个真实样例（截断）==
+
+--- multi_session_reasoning | q_4106e113 | 2024/05/31 (Fri) 07:58
+  question: How much total have I spent on coffee makers? Answer with the exact amount (e.g., "$45.00") only.
+  answer  : $260.00
+  answer_session_ids: ['sess_6a60a229', 'sess_425ef3c0', 'sess_77e68020', 'sess_eb706a71', 'sess_4a775052', 'sess_76eed403', 'sess_e75f5ef2', 'sess_27e88540']  / n_sessions: 12
+  [sess 0 turn 2 role=user images=[]] 'I’m definitely interested in both those things, especially how to phrase that first honest conversation without making it weird or heavy. The apps sound useful, but I think my biggest anxiety spike is in the moment when everyone’s looking at each other like, “'
+  [sess 1 turn 8 role=user images=[]] 'I’m definitely interested in examples, because I think the difference between a cue that feels natural and one that feels patronizing is probably pretty small in the middle of a game. I’d also like to have a couple versions that fit different roles I’m in (lik'
+  [sess 2 turn 4 role=user images=[]] 'The way you broke down burr type and stepped adjustments makes this feel a lot more manageable instead of like I’m signing up for a whole new hobby. I’m definitely leaning toward something conical and steel now, as long as it doesn’t sound like a vacuum cleane'
+  [sess 3 turn 0 role=user images=['haystack_images/864be6c0586c.jpg']] "Trying to grab dinner at this Austin food truck park and I'm staring at this giant menu board, totally overthinking it. <image> Can you break down what kind of menu this looks like just from the layout and how it's organized? How would you describe the section"
+  [sess 4 turn 4 role=user images=[]] 'That breakdown of screws, joints, and wear patterns makes me realize how much I usually just go with “vibe” instead of actually looking closely at how something’s built. I like the idea that weight and temperature can be little reality checks when my brain is '
+  [sess 5 turn 6 role=user images=[]] 'That breakdown already makes me rethink how I was mentally allocating money between the grinder and the machine, because I’d been assuming the “fun” part was the machine and the grinder was more of an afterthought. Speaking of questionable allocations, Barcelo'
+  [sess 7 turn 4 role=user images=['haystack_images/8fbfe701e92f.png']] "Got it, that explanation clears things up. Anyway, for the next part of this civics/business project, I'm looking at how India handles ID and payments. <image> Can you walk me through Aadhaar biometric enrollment and then how e‑KYC ties into direct benefit tra"
+  [sess 8 turn 2 role=user images=['needle_images/b0e7529d3c01.jpg']] 'I’m trying to get better about organizing my digital photos, but half the time I can’t remember why I even took certain pictures in the first place <image>. The game I’m watching has kind of hit a lull, so I’m killing time by flipping through my camera roll an'
+  [sess 9 turn 10 role=user images=[]] 'I like how narrowly this is scoped to just the specific iPad and Tab S9 FE, because that’s the only way I seem to avoid spiraling into research on ten other “almost right” models. I’m realizing the hard part for me isn’t picking a target, it’s sticking to it w'
+  [sess 11 turn 10 role=user images=[]] 'I like the idea of NSDR as a sort of “controlled drift” instead of a full nap, especially on those days when I’m tired but also kind of jittery and overfocused. I’m curious how the after-effect actually feels in practice compared to a 15–20 minute doze with an'
+
+--- temporal_reasoning | q_19011868 | 2023/10/10 (Tue) 00:00
+  question: Below are 8 facts. You need to sort these facts in chronological order. Requirements: Your output format must be numbers enclosed in parentheses without any other symbols or whitespace. For example: (1)(5)(2)(7)(3)(8)(6)(4)  (1) That spring, the rains arrived early, and I spent countless evenings near Marine Drive, sipping chai and watching the waves crash against the promenade. (2) A few months l
+  answer  : (5)(8)(1)(6)(2)(7)(4)(3)
+  answer_session_ids: ['sess_8c6d634e', 'sess_1e348c17', 'sess_9735dcfe', 'sess_d495d467', 'sess_e032db7e', 'sess_905d5c2b', 'sess_ed1da470', 'sess_72a68e3d']  / n_sessions: 13
+  [sess 1 turn 8 role=user images=[]] 'It’s wild to think of a cruise ship as a kind of moving quarantine bubble; I’d honestly never connected the buffet rules with national biosecurity before this. The AI scanning side is fascinating too, especially how it might complement rather than replace the '
+  [sess 2 turn 6 role=user images=[]] 'I’ve been getting into homemade drink recipes lately, especially when the weather turns stormy and I’m stuck indoors listening to the rain. Back in July 2021 during a monsoon spell, I tried out a different chai blend in my family’s kitchen and had it with some'
+  [sess 3 turn 8 role=user images=['needle_images/dc3d1f0be82a.jpg']] 'I’ve had a pretty hectic stretch lately, and I keep thinking about how much seaside rituals help me unwind after long days. I usually like slow walks by the water, a hot cup of tea, and just sitting still long enough to hear the waves and clear my head. Back i'
+  [sess 4 turn 2 role=user images=[]] 'I really like the idea of treating each shelf like a little stage or diorama; that makes the whole thing feel more like storytelling than storage. Speaking of which, most of my genre stuff ends up scattered, but a couple of my other science fiction books live '
+  [sess 5 turn 8 role=user images=[]] "That pantry-versus-freezer distinction is exactly the part I tend to overthink, especially when I've bought more than I realistically use in a few months. I'm also curious about how to handle things like sumac, dried chilies, and black lime once opened—do they"
+  [sess 6 turn 6 role=user images=[]] 'I’ve been thinking about how neighborhood soundscapes seem to get tied to long-term memory, like why certain background noises can instantly bring back a whole period of life. For a stretch from early 2013 to sometime in 2015, I was living near Marine Drive, a'
+  [sess 7 turn 2 role=user images=[]] 'I’ve been thinking about foods that instantly bring back childhood seasons, like roasted corn in the rainy months or mango slices in summer. When the June rains rolled in back in 2017, I suddenly found myself remembering those cozy afternoons in our family kit'
+  [sess 8 turn 6 role=user images=[]] 'That makes sense, especially the part about budget talk and side conversations revealing more than the formal record. In my internship, I remember noticing that the official language in meetings often sounded neutral, but the real hierarchy showed up in who go'
+  [sess 9 turn 2 role=user images=[]] "I like the distinction you're making between places that feel iconic and places where the night doesn't get swallowed by the music. I'm especially interested in spots that still have some energy around midnight but lean more toward conversation than full-on cl"
+  [sess 10 turn 0 role=user images=['haystack_images/cd649a6ec198.jpg']] "Trying to cram this in between meetings because procurement's already asking “does it integrate?” and I don't want to hand-wave. After vocal practice I wandered an edtech expo and snapped this setup. <image> The tablets were looping a slide with a diagram of i"
+  [sess 11 turn 8 role=user images=[]] 'I’ve been thinking about how certain smells can instantly bring back a specific place and moment, almost more than photos do. I’m trying to understand why some scents feel so tied to memory, especially city ones like rain, sea air, dust, or old buildings. I st'
+
+--- knowledge_update | q_02a2a7ab | 2024/06/01 (Sat) 05:31
+  question: What do I treat as my must-have now that I plan my meals around it? Answer with only the name or phrase, no explanation.
+  answer  : brioche
+  answer_session_ids: ['sess_e6f3934c', 'sess_1bb6f875', 'sess_3dc49aec', 'sess_db04d438']  / n_sessions: 12
+  [sess 1 turn 6 role=user images=['needle_images/52863df4ac95.jpg']] 'I think this is exactly why certain “extras” end up changing how I think about a whole meal, especially when the main is simple and steady. Sometimes I can’t tell whether I’m actually enjoying the contrast or just getting distracted by the loudest thing on the'
+  [sess 2 turn 10 role=user images=[]] 'That’s the part I’ve been trying to pressure-test, because on some teams the software itself wasn’t the problem so much as who had to keep feeding it every day. I’ve definitely seen a producer become the unofficial systems admin once revisions and approvals st'
+  [sess 3 turn 2 role=user images=['needle_images/0b7c3d0bfd71.jpg']] 'I’ve been getting weirdly fixated on specialty bakery finds lately, and it’s turning into a whole thing. Here’s a photo of a challah <image>, because this is the one I can’t stop thinking about. At some point I got especially hooked on that pillowy braided bre'
+  [sess 4 turn 10 role=user images=['needle_images/40feb84c8ab8.jpg']] "I like the idea of things I can do entirely in my head, because on rough nights even tiny movements feel like too much and I don't want anything that turns into a whole routine. Could you give me one or two very short visualization scripts, especially one aime"
+  [sess 5 turn 4 role=user images=[]] 'I’m really interested in how people build expertise through immersive apprenticeships in cultural institutions, especially in places where learning happens through daily practice and observation. One season, I started working in a historic Gion townhouse, exci'
+  [sess 6 turn 0 role=user images=['haystack_images/4d8a248bf364.jpg']] "Trying to squeeze this in before lunch because I need to write something up about it later. I brought Emma to this media literacy workshop at our local library, and this is the room they've got us in. <image> Can you walk me through what's likely going on in a"
+  [sess 8 turn 0 role=user images=['haystack_images/e2e6907e12cc.jpg']] "Trying to knock out a blog post about bookstore hunts with Evan and Tanya before my day gets derailed. I've got this shot from inside a used shop that's basically floor-to-ceiling chaos—narrow wooden aisles, stacks of books on the ground, handwritten section s"
+  [sess 9 turn 8 role=user images=['needle_images/ff05afe67da7.jpg']] 'I’m trying to design my weekly menus around one dependable centerpiece instead of planning every meal from scratch. Here’s a photo of the brioche <image> I keep coming back to, because it somehow works for breakfast, sandwiches, and even a snack board. Honestl'
+  [sess 10 turn 2 role=user images=[]] 'I really like the “Base + Flow + Glow” idea because it feels structured without being fussy, and it seems easy to tweak depending on how many people are coming over. I’m definitely drawn to the dried, muted color palette you described, especially since my dish'
+  [sess 11 turn 2 role=user images=[]] 'I am interested in the Fading Affect Bias, especially because some of the photos that used to sting now feel oddly neutral or even kind of sweet, while others still poke at really old insecurities. Speaking of shifting perspectives, we were just scrolling thro'
+
+--- information_extraction | q_ea6cbb9c | 2024/05/31 (Fri) 01:51
+  question: Where on the sign is the photo of the mountains located? Answer with a short phrase only, no explanation.
+  answer  : In the bottom right corner
+  answer_session_ids: ['sess_8308ec3c']  / n_sessions: 10
+  [sess 0 turn 6 role=user images=[]] 'I am interested in the auto-reply idea, especially for something like Instagram DMs where people might message even if I’ve said I’m not up for talking. I think part of my brain still worries that if I set a lot of boundaries I’ll come off as cold, even if I r'
+  [sess 2 turn 2 role=user images=['needle_images/9c466e40ecc6.jpeg']] 'Those formats sound perfect for the kind of low-pressure, silly energy I’m hoping to create, especially the “Unreliable Historians” bit. It makes me think about how much the style of the surreal art itself influences how playful people feel versus intimidated.'
+  [sess 3 turn 4 role=user images=['needle_images/563de8e78894.jpg']] "I think the part that throws me off most is when a building looks very formal and symmetrical, but the ornament still feels busy enough that I second-guess whether I'm looking at late Victorian instead of Beaux-Arts. I also keep wondering how much roof shape s"
+  [sess 4 turn 8 role=user images=[]] 'That distinction between technically quiet and actually restorative is exactly what I’m trying to get better at spotting before I go somewhere. I can usually tell when a place is scenic, but I’m less confident about reading whether the edges will feel settled '
+  [sess 5 turn 10 role=user images=['haystack_images/9d751ed366d5.jpg']] "Yeah, that breakdown for Luna's course totally works for me. Speaking of maps and layouts, I'm at a trailhead getting ready for an evening walk—mind helping me read this kiosk map? <image> From the layout alone, can you tell if these routes are mostly color‑co"
+  [sess 6 turn 0 role=user images=['haystack_images/b8e45da06efb.jpg']] "Snapped this on my way through the site and now I'm curious. This is the central hub with those long hallways shooting out like spokes, barrel-vaulted ceilings, peeling paint, skylights over some of the corridors, iron bars, and everything kind of vanishing in"
+  [sess 8 turn 6 role=user images=[]] 'This is really helpful for wrapping my head around how much is “policy” versus “vibes at the counter.” I’m trying to balance the odds of getting measured against the cost of just accepting an oversize fee in advance. Speaking of which, on a different trip I’m '
+  [sess 9 turn 8 role=user images=[]] 'The Origin + Motivation + Action structure makes a lot of sense, especially the bit about explaining design details through the story so they’re instantly legible. I’m really curious how that translates into a small “pose library” for a mascot that has to work'
+
+--- answer_refusal | q_7df4e688 | 2024/06/01 (Sat) 18:59
+  question: How many vertical cables are visible on one side of the bridge?
+  answer  : Insufficient information
+  answer_session_ids: []  / n_sessions: 16
+  (AR 无 has_answer 轮) 首轮: What is the role of government agencies in protecting the endemic bird species in Libya?

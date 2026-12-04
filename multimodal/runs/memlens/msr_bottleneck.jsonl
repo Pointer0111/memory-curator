@@ -1,0 +1,160 @@
+{"qid": "q_4106e113", "cond": "ev_turns_7B", "score": 0, "n_turns": 8, "n_img": 1, "chars": 5575, "pred": "$150.00", "gold": "$260.00", "qsub": "arithmetic"}
+{"qid": "q_4106e113", "cond": "ev_turns_API", "score": 0, "n_turns": 8, "n_img": 1, "chars": 5575, "pred": "$150.00", "gold": "$260.00", "qsub": "arithmetic"}
+{"qid": "q_4106e113", "cond": "ev_session_API", "score": 0, "n_turns": 92, "n_img": 9, "chars": 100771, "pred": "From the conversation history, you mentioned:\n\n1. \"I just checked my banking app between plays and saw that the Nespresso machine I bought last week d", "gold": "$260.00", "qsub": "arithmetic"}
+{"qid": "q_4106e113", "cond": "full_API", "score": 0, "n_turns": 110, "n_img": 12, "chars": 122828, "pred": "$215.00", "gold": "$260.00", "qsub": "arithmetic"}
+{"qid": "q_a350fb7d", "cond": "ev_turns_7B", "score": 0, "n_turns": 8, "n_img": 1, "chars": 5889, "pred": "2", "gold": "3", "qsub": "counting"}
+{"qid": "q_a350fb7d", "cond": "ev_turns_API", "score": 0, "n_turns": 8, "n_img": 1, "chars": 5889, "pred": "2", "gold": "3", "qsub": "counting"}
+{"qid": "q_a350fb7d", "cond": "ev_session_API", "score": 0, "n_turns": 90, "n_img": 9, "chars": 100960, "pred": "Insufficient information.", "gold": "3", "qsub": "counting"}
+{"qid": "q_a350fb7d", "cond": "full_API", "score": 0, "n_turns": 122, "n_img": 11, "chars": 129529, "pred": "Insufficient information.", "gold": "3", "qsub": "counting"}
+{"qid": "q_32db3de4", "cond": "ev_turns_7B", "score": 0, "n_turns": 8, "n_img": 1, "chars": 5551, "pred": "$250.00", "gold": "$290", "qsub": "arithmetic"}
+{"qid": "q_32db3de4", "cond": "ev_turns_API", "score": 0, "n_turns": 8, "n_img": 1, "chars": 5551, "pred": "$250.00", "gold": "$290", "qsub": "arithmetic"}
+{"qid": "q_32db3de4", "cond": "ev_session_API", "score": 0, "n_turns": 90, "n_img": 9, "chars": 96959, "pred": "$250.00", "gold": "$290", "qsub": "arithmetic"}
+{"qid": "q_32db3de4", "cond": "full_API", "score": 0, "n_turns": 121, "n_img": 12, "chars": 120280, "pred": "Insufficient information.", "gold": "$290", "qsub": "arithmetic"}
+{"qid": "q_2dbd6082", "cond": "ev_turns_7B", "score": 0, "n_turns": 8, "n_img": 0, "chars": 5612, "pred": "Insufficient information.", "gold": "$27.00", "qsub": "arithmetic"}
+{"qid": "q_2dbd6082", "cond": "ev_turns_API", "score": 1, "n_turns": 8, "n_img": 0, "chars": 5612, "pred": "$27.00", "gold": "$27.00", "qsub": "arithmetic"}
+{"qid": "q_2dbd6082", "cond": "ev_session_API", "score": 0, "n_turns": 88, "n_img": 8, "chars": 97027, "pred": "Insufficient information.", "gold": "$27.00", "qsub": "arithmetic"}
+{"qid": "q_2dbd6082", "cond": "full_API", "score": 0, "n_turns": 110, "n_img": 11, "chars": 119289, "pred": "Insufficient information.", "gold": "$27.00", "qsub": "arithmetic"}
+{"qid": "q_cc5afaeb", "cond": "ev_turns_7B", "score": 1, "n_turns": 8, "n_img": 0, "chars": 5655, "pred": "2", "gold": "2", "qsub": "counting"}
+{"qid": "q_cc5afaeb", "cond": "ev_turns_API", "score": 1, "n_turns": 8, "n_img": 0, "chars": 5655, "pred": "2", "gold": "2", "qsub": "counting"}
+{"qid": "q_cc5afaeb", "cond": "ev_session_API", "score": 0, "n_turns": 86, "n_img": 8, "chars": 95228, "pred": "3", "gold": "2", "qsub": "counting"}
+{"qid": "q_cc5afaeb", "cond": "full_API", "score": 0, "n_turns": 117, "n_img": 12, "chars": 121177, "pred": "3", "gold": "2", "qsub": "counting"}
+{"qid": "q_c4c1e50e", "cond": "ev_turns_7B", "score": 0, "n_turns": 8, "n_img": 1, "chars": 5287, "pred": "No", "gold": "Yes", "qsub": "entity_resolution"}
+{"qid": "q_c4c1e50e", "cond": "ev_turns_API", "score": 0, "n_turns": 8, "n_img": 1, "chars": 5287, "pred": "No", "gold": "Yes", "qsub": "entity_resolution"}
+{"qid": "q_c4c1e50e", "cond": "ev_session_API", "score": 0, "n_turns": 88, "n_img": 9, "chars": 94880, "pred": "No", "gold": "Yes", "qsub": "entity_resolution"}
+{"qid": "q_c4c1e50e", "cond": "full_API", "score": 0, "n_turns": 123, "n_img": 12, "chars": 124625, "pred": "No", "gold": "Yes", "qsub": "entity_resolution"}
+{"qid": "q_ffdd3055", "cond": "ev_turns_7B", "score": 0, "n_turns": 7, "n_img": 1, "chars": 4619, "pred": "$379.00", "gold": "$433.99", "qsub": "arithmetic"}
+{"qid": "q_ffdd3055", "cond": "ev_turns_API", "score": 0, "n_turns": 7, "n_img": 1, "chars": 4619, "pred": "$379.00", "gold": "$433.99", "qsub": "arithmetic"}
+{"qid": "q_ffdd3055", "cond": "ev_session_API", "score": 0, "n_turns": 81, "n_img": 8, "chars": 89564, "pred": "$378.00", "gold": "$433.99", "qsub": "arithmetic"}
+{"qid": "q_ffdd3055", "cond": "full_API", "score": 0, "n_turns": 115, "n_img": 12, "chars": 119334, "pred": "$389.00", "gold": "$433.99", "qsub": "arithmetic"}
+{"qid": "q_12ba35ff", "cond": "ev_turns_7B", "score": 1, "n_turns": 8, "n_img": 1, "chars": 5633, "pred": "No", "gold": "No", "qsub": "entity_resolution"}
+{"qid": "q_12ba35ff", "cond": "ev_turns_API", "score": 1, "n_turns": 8, "n_img": 1, "chars": 5633, "pred": "No", "gold": "No", "qsub": "entity_resolution"}
+{"qid": "q_12ba35ff", "cond": "ev_session_API", "score": 1, "n_turns": 86, "n_img": 9, "chars": 95307, "pred": "No", "gold": "No", "qsub": "entity_resolution"}
+{"qid": "q_12ba35ff", "cond": "full_API", "score": 1, "n_turns": 129, "n_img": 12, "chars": 127412, "pred": "No", "gold": "No", "qsub": "entity_resolution"}
+{"qid": "q_6ce13646", "cond": "ev_turns_7B", "score": 0, "n_turns": 8, "n_img": 0, "chars": 6153, "pred": "$430.00", "gold": "$460.00", "qsub": "arithmetic"}
+{"qid": "q_6ce13646", "cond": "ev_turns_API", "score": 0, "n_turns": 8, "n_img": 0, "chars": 6153, "pred": "$430.00", "gold": "$460.00", "qsub": "arithmetic"}
+{"qid": "q_6ce13646", "cond": "ev_session_API", "score": 0, "n_turns": 84, "n_img": 8, "chars": 92540, "pred": "Insufficient information.", "gold": "$460.00", "qsub": "arithmetic"}
+{"qid": "q_6ce13646", "cond": "full_API", "score": 0, "n_turns": 104, "n_img": 12, "chars": 117268, "pred": "Insufficient information.", "gold": "$460.00", "qsub": "arithmetic"}
+{"qid": "q_a7bf0234", "cond": "ev_turns_7B", "score": 0, "n_turns": 8, "n_img": 1, "chars": 5362, "pred": "$140.00", "gold": "$170.00", "qsub": "arithmetic"}
+{"qid": "q_a7bf0234", "cond": "ev_turns_API", "score": 0, "n_turns": 8, "n_img": 1, "chars": 5362, "pred": "$140.00", "gold": "$170.00", "qsub": "arithmetic"}
+{"qid": "q_a7bf0234", "cond": "ev_session_API", "score": 0, "n_turns": 84, "n_img": 9, "chars": 91151, "pred": "$140.00", "gold": "$170.00", "qsub": "arithmetic"}
+{"qid": "q_a7bf0234", "cond": "full_API", "score": 0, "n_turns": 125, "n_img": 12, "chars": 123518, "pred": "$140.00", "gold": "$170.00", "qsub": "arithmetic"}
+{"qid": "q_b18611e9", "cond": "ev_turns_7B", "score": 0, "n_turns": 8, "n_img": 0, "chars": 5549, "pred": "$11.75", "gold": "$18.75", "qsub": "arithmetic"}
+{"qid": "q_b18611e9", "cond": "ev_turns_API", "score": 0, "n_turns": 8, "n_img": 0, "chars": 5549, "pred": "$11.75", "gold": "$18.75", "qsub": "arithmetic"}
+{"qid": "q_b18611e9", "cond": "ev_session_API", "score": 0, "n_turns": 86, "n_img": 8, "chars": 92206, "pred": "$11.75", "gold": "$18.75", "qsub": "arithmetic"}
+{"qid": "q_b18611e9", "cond": "full_API", "score": 0, "n_turns": 118, "n_img": 12, "chars": 124962, "pred": "$10.75", "gold": "$18.75", "qsub": "arithmetic"}
+{"qid": "q_6dcfdc3e", "cond": "ev_turns_7B", "score": 0, "n_turns": 8, "n_img": 1, "chars": 5598, "pred": "Insufficient information.", "gold": "No", "qsub": "entity_resolution"}
+{"qid": "q_6dcfdc3e", "cond": "ev_turns_API", "score": 0, "n_turns": 8, "n_img": 1, "chars": 5598, "pred": "Insufficient information.", "gold": "No", "qsub": "entity_resolution"}
+{"qid": "q_6dcfdc3e", "cond": "ev_session_API", "score": 1, "n_turns": 82, "n_img": 9, "chars": 89592, "pred": "No", "gold": "No", "qsub": "entity_resolution"}
+{"qid": "q_6dcfdc3e", "cond": "full_API", "score": 1, "n_turns": 110, "n_img": 12, "chars": 122040, "pred": "No", "gold": "No", "qsub": "entity_resolution"}
+{"qid": "q_0b8d3ada", "cond": "ev_turns_7B", "score": 0, "n_turns": 8, "n_img": 1, "chars": 5888, "pred": "3", "gold": "4", "qsub": "counting"}
+{"qid": "q_0b8d3ada", "cond": "ev_turns_API", "score": 0, "n_turns": 8, "n_img": 1, "chars": 5888, "pred": "3", "gold": "4", "qsub": "counting"}
+{"qid": "q_0b8d3ada", "cond": "ev_session_API", "score": 0, "n_turns": 88, "n_img": 9, "chars": 92931, "pred": "3", "gold": "4", "qsub": "counting"}
+{"qid": "q_0b8d3ada", "cond": "full_API", "score": 0, "n_turns": 124, "n_img": 12, "chars": 123910, "pred": "3", "gold": "4", "qsub": "counting"}
+{"qid": "q_49dd3bf4", "cond": "ev_turns_7B", "score": 0, "n_turns": 8, "n_img": 1, "chars": 6503, "pred": "$105.00", "gold": "$225", "qsub": "arithmetic"}
+{"qid": "q_49dd3bf4", "cond": "ev_turns_API", "score": 0, "n_turns": 8, "n_img": 1, "chars": 6503, "pred": "$105.00", "gold": "$225", "qsub": "arithmetic"}
+{"qid": "q_49dd3bf4", "cond": "ev_session_API", "score": 0, "n_turns": 82, "n_img": 9, "chars": 91306, "pred": "Insufficient information.", "gold": "$225", "qsub": "arithmetic"}
+{"qid": "q_49dd3bf4", "cond": "full_API", "score": 0, "n_turns": 126, "n_img": 12, "chars": 123516, "pred": "$165.00", "gold": "$225", "qsub": "arithmetic"}
+{"qid": "q_5546369a", "cond": "ev_turns_7B", "score": 1, "n_turns": 8, "n_img": 0, "chars": 4923, "pred": "2", "gold": "2", "qsub": "counting"}
+{"qid": "q_5546369a", "cond": "ev_turns_API", "score": 1, "n_turns": 8, "n_img": 0, "chars": 4923, "pred": "2", "gold": "2", "qsub": "counting"}
+{"qid": "q_5546369a", "cond": "ev_session_API", "score": 1, "n_turns": 86, "n_img": 8, "chars": 91514, "pred": "2", "gold": "2", "qsub": "counting"}
+{"qid": "q_5546369a", "cond": "full_API", "score": 1, "n_turns": 118, "n_img": 12, "chars": 124744, "pred": "2", "gold": "2", "qsub": "counting"}
+{"qid": "q_07697cb0", "cond": "ev_turns_7B", "score": 0, "n_turns": 8, "n_img": 0, "chars": 5462, "pred": "Insufficient information.", "gold": "4", "qsub": "counting"}
+{"qid": "q_07697cb0", "cond": "ev_turns_API", "score": 0, "n_turns": 8, "n_img": 0, "chars": 5462, "pred": "Insufficient information.", "gold": "4", "qsub": "counting"}
+{"qid": "q_07697cb0", "cond": "ev_session_API", "score": 0, "n_turns": 88, "n_img": 8, "chars": 93833, "pred": "1", "gold": "4", "qsub": "counting"}
+{"qid": "q_07697cb0", "cond": "full_API", "score": 0, "n_turns": 124, "n_img": 12, "chars": 125299, "pred": "Insufficient information.", "gold": "4", "qsub": "counting"}
+{"qid": "q_f993a7fa", "cond": "ev_turns_7B", "score": 0, "n_turns": 8, "n_img": 0, "chars": 5218, "pred": "Insufficient information.", "gold": "800", "qsub": "entity_resolution"}
+{"qid": "q_f993a7fa", "cond": "ev_turns_API", "score": 0, "n_turns": 8, "n_img": 0, "chars": 5218, "pred": "Insufficient information.", "gold": "800", "qsub": "entity_resolution"}
+{"qid": "q_f993a7fa", "cond": "ev_session_API", "score": 0, "n_turns": 86, "n_img": 8, "chars": 93253, "pred": "600", "gold": "800", "qsub": "entity_resolution"}
+{"qid": "q_f993a7fa", "cond": "full_API", "score": 0, "n_turns": 120, "n_img": 12, "chars": 123136, "pred": "600", "gold": "800", "qsub": "entity_resolution"}
+{"qid": "q_f746d20a", "cond": "ev_turns_7B", "score": 1, "n_turns": 8, "n_img": 0, "chars": 5424, "pred": "2", "gold": "2", "qsub": "counting"}
+{"qid": "q_f746d20a", "cond": "ev_turns_API", "score": 1, "n_turns": 8, "n_img": 0, "chars": 5424, "pred": "2", "gold": "2", "qsub": "counting"}
+{"qid": "q_f746d20a", "cond": "ev_session_API", "score": 1, "n_turns": 86, "n_img": 8, "chars": 92813, "pred": "2", "gold": "2", "qsub": "counting"}
+{"qid": "q_f746d20a", "cond": "full_API", "score": 1, "n_turns": 125, "n_img": 11, "chars": 125805, "pred": "2", "gold": "2", "qsub": "counting"}
+{"qid": "q_34f9d452", "cond": "ev_turns_7B", "score": 1, "n_turns": 7, "n_img": 1, "chars": 5206, "pred": "$590.00", "gold": "$590", "qsub": "arithmetic"}
+{"qid": "q_34f9d452", "cond": "ev_turns_API", "score": 1, "n_turns": 7, "n_img": 1, "chars": 5206, "pred": "$590.00", "gold": "$590", "qsub": "arithmetic"}
+{"qid": "q_34f9d452", "cond": "ev_session_API", "score": 0, "n_turns": 83, "n_img": 8, "chars": 90580, "pred": "$560.00", "gold": "$590", "qsub": "arithmetic"}
+{"qid": "q_34f9d452", "cond": "full_API", "score": 1, "n_turns": 126, "n_img": 12, "chars": 125532, "pred": "$590.00", "gold": "$590", "qsub": "arithmetic"}
+{"qid": "q_81b4a93f", "cond": "ev_turns_7B", "score": 0, "n_turns": 7, "n_img": 1, "chars": 5296, "pred": "1", "gold": "2", "qsub": "counting"}
+{"qid": "q_81b4a93f", "cond": "ev_turns_API", "score": 0, "n_turns": 7, "n_img": 1, "chars": 5296, "pred": "1", "gold": "2", "qsub": "counting"}
+{"qid": "q_81b4a93f", "cond": "ev_session_API", "score": 1, "n_turns": 77, "n_img": 8, "chars": 86462, "pred": "2", "gold": "2", "qsub": "counting"}
+{"qid": "q_81b4a93f", "cond": "full_API", "score": 1, "n_turns": 113, "n_img": 12, "chars": 118331, "pred": "2", "gold": "2", "qsub": "counting"}
+{"qid": "q_32ea8dd8", "cond": "ev_turns_7B", "score": 0, "n_turns": 8, "n_img": 0, "chars": 5691, "pred": "0", "gold": "3", "qsub": "counting"}
+{"qid": "q_32ea8dd8", "cond": "ev_turns_API", "score": 0, "n_turns": 8, "n_img": 0, "chars": 5691, "pred": "0", "gold": "3", "qsub": "counting"}
+{"qid": "q_32ea8dd8", "cond": "ev_session_API", "score": 0, "n_turns": 82, "n_img": 8, "chars": 90843, "pred": "Insufficient information.", "gold": "3", "qsub": "counting"}
+{"qid": "q_32ea8dd8", "cond": "full_API", "score": 0, "n_turns": 123, "n_img": 12, "chars": 125458, "pred": "Insufficient information.", "gold": "3", "qsub": "counting"}
+{"qid": "q_01bd08d0", "cond": "ev_turns_7B", "score": 1, "n_turns": 8, "n_img": 0, "chars": 5643, "pred": "Yes", "gold": "Yes", "qsub": "entity_resolution"}
+{"qid": "q_01bd08d0", "cond": "ev_turns_API", "score": 1, "n_turns": 8, "n_img": 0, "chars": 5643, "pred": "Yes", "gold": "Yes", "qsub": "entity_resolution"}
+{"qid": "q_01bd08d0", "cond": "ev_session_API", "score": 1, "n_turns": 80, "n_img": 8, "chars": 86942, "pred": "Yes", "gold": "Yes", "qsub": "entity_resolution"}
+{"qid": "q_01bd08d0", "cond": "full_API", "score": 1, "n_turns": 111, "n_img": 12, "chars": 122886, "pred": "Yes", "gold": "Yes", "qsub": "entity_resolution"}
+{"qid": "q_c3fa6b8d", "cond": "ev_turns_7B", "score": 1, "n_turns": 8, "n_img": 1, "chars": 5567, "pred": "3", "gold": "3", "qsub": "counting"}
+{"qid": "q_c3fa6b8d", "cond": "ev_turns_API", "score": 1, "n_turns": 8, "n_img": 1, "chars": 5567, "pred": "3", "gold": "3", "qsub": "counting"}
+{"qid": "q_c3fa6b8d", "cond": "ev_session_API", "score": 1, "n_turns": 82, "n_img": 9, "chars": 88565, "pred": "3", "gold": "3", "qsub": "counting"}
+{"qid": "q_c3fa6b8d", "cond": "full_API", "score": 1, "n_turns": 123, "n_img": 12, "chars": 124049, "pred": "3", "gold": "3", "qsub": "counting"}
+{"qid": "q_ffd850ba", "cond": "ev_turns_7B", "score": 1, "n_turns": 8, "n_img": 1, "chars": 5276, "pred": "3", "gold": "3", "qsub": "entity_resolution"}
+{"qid": "q_ffd850ba", "cond": "ev_turns_API", "score": 1, "n_turns": 8, "n_img": 1, "chars": 5276, "pred": "3", "gold": "3", "qsub": "entity_resolution"}
+{"qid": "q_ffd850ba", "cond": "ev_session_API", "score": 0, "n_turns": 82, "n_img": 9, "chars": 90622, "pred": "Insufficient information.", "gold": "3", "qsub": "entity_resolution"}
+{"qid": "q_ffd850ba", "cond": "full_API", "score": 0, "n_turns": 114, "n_img": 12, "chars": 120447, "pred": "Insufficient information.", "gold": "3", "qsub": "entity_resolution"}
+{"qid": "q_02f2995d", "cond": "ev_turns_7B", "score": 0, "n_turns": 7, "n_img": 0, "chars": 4517, "pred": "$70.00", "gold": "$125.00", "qsub": "arithmetic"}
+{"qid": "q_02f2995d", "cond": "ev_turns_API", "score": 0, "n_turns": 7, "n_img": 0, "chars": 4517, "pred": "$70.00", "gold": "$125.00", "qsub": "arithmetic"}
+{"qid": "q_02f2995d", "cond": "ev_session_API", "score": 0, "n_turns": 79, "n_img": 7, "chars": 85900, "pred": "$70.00", "gold": "$125.00", "qsub": "arithmetic"}
+{"qid": "q_02f2995d", "cond": "full_API", "score": 0, "n_turns": 115, "n_img": 12, "chars": 119369, "pred": "Insufficient information.", "gold": "$125.00", "qsub": "arithmetic"}
+{"qid": "q_5635e9aa", "cond": "ev_turns_7B", "score": 0, "n_turns": 7, "n_img": 0, "chars": 4849, "pred": "$65.00", "gold": "$290", "qsub": "arithmetic"}
+{"qid": "q_5635e9aa", "cond": "ev_turns_API", "score": 0, "n_turns": 7, "n_img": 0, "chars": 4849, "pred": "$65.00", "gold": "$290", "qsub": "arithmetic"}
+{"qid": "q_5635e9aa", "cond": "ev_session_API", "score": 0, "n_turns": 77, "n_img": 7, "chars": 85954, "pred": "Insufficient information.", "gold": "$290", "qsub": "arithmetic"}
+{"qid": "q_5635e9aa", "cond": "full_API", "score": 0, "n_turns": 118, "n_img": 11, "chars": 122771, "pred": "Insufficient information.", "gold": "$290", "qsub": "arithmetic"}
+{"qid": "q_40e70969", "cond": "ev_turns_7B", "score": 0, "n_turns": 8, "n_img": 0, "chars": 5577, "pred": "Insufficient information.", "gold": "Yes", "qsub": "entity_resolution"}
+{"qid": "q_40e70969", "cond": "ev_turns_API", "score": 0, "n_turns": 8, "n_img": 0, "chars": 5577, "pred": "Insufficient information.", "gold": "Yes", "qsub": "entity_resolution"}
+{"qid": "q_40e70969", "cond": "ev_session_API", "score": 0, "n_turns": 80, "n_img": 8, "chars": 86296, "pred": "No", "gold": "Yes", "qsub": "entity_resolution"}
+{"qid": "q_40e70969", "cond": "full_API", "score": 0, "n_turns": 117, "n_img": 11, "chars": 124146, "pred": "No", "gold": "Yes", "qsub": "entity_resolution"}
+{"qid": "q_bb91da36", "cond": "ev_turns_7B", "score": 0, "n_turns": 8, "n_img": 1, "chars": 5952, "pred": "2", "gold": "3", "qsub": "counting"}
+{"qid": "q_bb91da36", "cond": "ev_turns_API", "score": 0, "n_turns": 8, "n_img": 1, "chars": 5952, "pred": "2", "gold": "3", "qsub": "counting"}
+{"qid": "q_bb91da36", "cond": "ev_session_API", "score": 0, "n_turns": 80, "n_img": 9, "chars": 88165, "pred": "2", "gold": "3", "qsub": "counting"}
+{"qid": "q_bb91da36", "cond": "full_API", "score": 0, "n_turns": 127, "n_img": 12, "chars": 126985, "pred": "2", "gold": "3", "qsub": "counting"}
+{"qid": "q_10d17702", "cond": "ev_turns_7B", "score": 1, "n_turns": 8, "n_img": 0, "chars": 5811, "pred": "No", "gold": "No", "qsub": "entity_resolution"}
+{"qid": "q_10d17702", "cond": "ev_turns_API", "score": 1, "n_turns": 8, "n_img": 0, "chars": 5811, "pred": "No", "gold": "No", "qsub": "entity_resolution"}
+{"qid": "q_10d17702", "cond": "ev_session_API", "score": 0, "n_turns": 80, "n_img": 8, "chars": 87979, "pred": "Insufficient information.", "gold": "No", "qsub": "entity_resolution"}
+{"qid": "q_10d17702", "cond": "full_API", "score": 1, "n_turns": 125, "n_img": 12, "chars": 128301, "pred": "No", "gold": "No", "qsub": "entity_resolution"}
+{"qid": "q_493a971b", "cond": "ev_turns_7B", "score": 1, "n_turns": 7, "n_img": 0, "chars": 4998, "pred": "3", "gold": "3", "qsub": "counting"}
+{"qid": "q_493a971b", "cond": "ev_turns_API", "score": 1, "n_turns": 7, "n_img": 0, "chars": 4998, "pred": "3", "gold": "3", "qsub": "counting"}
+{"qid": "q_493a971b", "cond": "ev_session_API", "score": 1, "n_turns": 75, "n_img": 7, "chars": 82482, "pred": "3", "gold": "3", "qsub": "counting"}
+{"qid": "q_493a971b", "cond": "full_API", "score": 1, "n_turns": 126, "n_img": 11, "chars": 122398, "pred": "3", "gold": "3", "qsub": "counting"}
+{"qid": "q_dab738d9", "cond": "ev_turns_7B", "score": 0, "n_turns": 7, "n_img": 1, "chars": 5448, "pred": "2", "gold": "3", "qsub": "counting"}
+{"qid": "q_dab738d9", "cond": "ev_turns_API", "score": 0, "n_turns": 7, "n_img": 1, "chars": 5448, "pred": "2", "gold": "3", "qsub": "counting"}
+{"qid": "q_dab738d9", "cond": "ev_session_API", "score": 0, "n_turns": 77, "n_img": 8, "chars": 84338, "pred": "2", "gold": "3", "qsub": "counting"}
+{"qid": "q_dab738d9", "cond": "full_API", "score": 0, "n_turns": 118, "n_img": 12, "chars": 121620, "pred": "2", "gold": "3", "qsub": "counting"}
+{"qid": "q_146e49d5", "cond": "ev_turns_7B", "score": 1, "n_turns": 7, "n_img": 0, "chars": 4883, "pred": "$255.00", "gold": "$255.00", "qsub": "arithmetic"}
+{"qid": "q_146e49d5", "cond": "ev_turns_API", "score": 1, "n_turns": 7, "n_img": 0, "chars": 4883, "pred": "$255.00", "gold": "$255.00", "qsub": "arithmetic"}
+{"qid": "q_146e49d5", "cond": "ev_session_API", "score": 0, "n_turns": 77, "n_img": 7, "chars": 84665, "pred": "$145.00", "gold": "$255.00", "qsub": "arithmetic"}
+{"qid": "q_146e49d5", "cond": "full_API", "score": 1, "n_turns": 122, "n_img": 12, "chars": 127546, "pred": "You mentioned spending:\n- $85 on a brand-new set of dumbbells for a trip.\n- $60 on a cast-iron kettlebell you checked in your luggage.\n- $110 on a sin", "gold": "$255.00", "qsub": "arithmetic"}
+{"qid": "q_f7d3cda2", "cond": "ev_turns_7B", "score": 1, "n_turns": 7, "n_img": 1, "chars": 5017, "pred": "Yes", "gold": "Yes", "qsub": "entity_resolution"}
+{"qid": "q_f7d3cda2", "cond": "ev_turns_API", "score": 1, "n_turns": 7, "n_img": 1, "chars": 5017, "pred": "Yes", "gold": "Yes", "qsub": "entity_resolution"}
+{"qid": "q_f7d3cda2", "cond": "ev_session_API", "score": 1, "n_turns": 77, "n_img": 8, "chars": 86303, "pred": "Yes", "gold": "Yes", "qsub": "entity_resolution"}
+{"qid": "q_f7d3cda2", "cond": "full_API", "score": 1, "n_turns": 122, "n_img": 12, "chars": 125768, "pred": "Yes", "gold": "Yes", "qsub": "entity_resolution"}
+{"qid": "q_de5d2784", "cond": "ev_turns_7B", "score": 1, "n_turns": 7, "n_img": 0, "chars": 5324, "pred": "Yes", "gold": "Yes", "qsub": "entity_resolution"}
+{"qid": "q_de5d2784", "cond": "ev_turns_API", "score": 1, "n_turns": 7, "n_img": 0, "chars": 5324, "pred": "Yes", "gold": "Yes", "qsub": "entity_resolution"}
+{"qid": "q_de5d2784", "cond": "ev_session_API", "score": 0, "n_turns": 77, "n_img": 7, "chars": 86606, "pred": "Insufficient information.", "gold": "Yes", "qsub": "entity_resolution"}
+{"qid": "q_de5d2784", "cond": "full_API", "score": 0, "n_turns": 122, "n_img": 11, "chars": 122708, "pred": "Insufficient information.", "gold": "Yes", "qsub": "entity_resolution"}
+{"qid": "q_d460601e", "cond": "ev_turns_7B", "score": 0, "n_turns": 7, "n_img": 0, "chars": 5499, "pred": "$11.00", "gold": "$13.00", "qsub": "arithmetic"}
+{"qid": "q_d460601e", "cond": "ev_turns_API", "score": 0, "n_turns": 7, "n_img": 0, "chars": 5499, "pred": "$11.00", "gold": "$13.00", "qsub": "arithmetic"}
+{"qid": "q_d460601e", "cond": "ev_session_API", "score": 0, "n_turns": 75, "n_img": 7, "chars": 84711, "pred": "Insufficient information.", "gold": "$13.00", "qsub": "arithmetic"}
+{"qid": "q_d460601e", "cond": "full_API", "score": 0, "n_turns": 116, "n_img": 12, "chars": 124563, "pred": "Insufficient information.", "gold": "$13.00", "qsub": "arithmetic"}
+{"qid": "q_76444648", "cond": "ev_turns_7B", "score": 1, "n_turns": 7, "n_img": 0, "chars": 5351, "pred": "Yes", "gold": "Yes", "qsub": "entity_resolution"}
+{"qid": "q_76444648", "cond": "ev_turns_API", "score": 1, "n_turns": 7, "n_img": 0, "chars": 5351, "pred": "Yes", "gold": "Yes", "qsub": "entity_resolution"}
+{"qid": "q_76444648", "cond": "ev_session_API", "score": 1, "n_turns": 73, "n_img": 7, "chars": 80190, "pred": "Yes", "gold": "Yes", "qsub": "entity_resolution"}
+{"qid": "q_76444648", "cond": "full_API", "score": 1, "n_turns": 120, "n_img": 10, "chars": 126270, "pred": "Yes", "gold": "Yes", "qsub": "entity_resolution"}
+{"qid": "q_6306d10e", "cond": "ev_turns_7B", "score": 0, "n_turns": 7, "n_img": 1, "chars": 4967, "pred": "Insufficient information.", "gold": "3", "qsub": "counting"}
+{"qid": "q_6306d10e", "cond": "ev_turns_API", "score": 0, "n_turns": 7, "n_img": 1, "chars": 4967, "pred": "Insufficient information.", "gold": "3", "qsub": "counting"}
+{"qid": "q_6306d10e", "cond": "ev_session_API", "score": 0, "n_turns": 73, "n_img": 8, "chars": 81497, "pred": "Insufficient information.", "gold": "3", "qsub": "counting"}
+{"qid": "q_6306d10e", "cond": "full_API", "score": 0, "n_turns": 128, "n_img": 11, "chars": 123631, "pred": "Insufficient information.", "gold": "3", "qsub": "counting"}
+{"qid": "q_04a7e0bc", "cond": "ev_turns_7B", "score": 1, "n_turns": 7, "n_img": 0, "chars": 4816, "pred": "Yes", "gold": "Yes", "qsub": "entity_resolution"}
+{"qid": "q_04a7e0bc", "cond": "ev_turns_API", "score": 1, "n_turns": 7, "n_img": 0, "chars": 4816, "pred": "Yes", "gold": "Yes", "qsub": "entity_resolution"}
+{"qid": "q_04a7e0bc", "cond": "ev_session_API", "score": 1, "n_turns": 75, "n_img": 7, "chars": 82883, "pred": "Yes", "gold": "Yes", "qsub": "entity_resolution"}
+{"qid": "q_04a7e0bc", "cond": "full_API", "score": 1, "n_turns": 121, "n_img": 10, "chars": 124327, "pred": "Yes", "gold": "Yes", "qsub": "entity_resolution"}
+{"qid": "q_8777e597", "cond": "ev_turns_7B", "score": 0, "n_turns": 6, "n_img": 1, "chars": 4296, "pred": "Insufficient information.", "gold": "No", "qsub": "entity_resolution"}
+{"qid": "q_8777e597", "cond": "ev_turns_API", "score": 0, "n_turns": 6, "n_img": 1, "chars": 4296, "pred": "Insufficient information.", "gold": "No", "qsub": "entity_resolution"}
+{"qid": "q_8777e597", "cond": "ev_session_API", "score": 0, "n_turns": 70, "n_img": 7, "chars": 75320, "pred": "Insufficient information.", "gold": "No", "qsub": "entity_resolution"}
+{"qid": "q_8777e597", "cond": "full_API", "score": 0, "n_turns": 112, "n_img": 12, "chars": 117814, "pred": "Insufficient information.", "gold": "No", "qsub": "entity_resolution"}
+{"qid": "q_0fa108bc", "cond": "ev_turns_7B", "score": 0, "n_turns": 7, "n_img": 0, "chars": 5097, "pred": "4", "gold": "5", "qsub": "counting"}
+{"qid": "q_0fa108bc", "cond": "ev_turns_API", "score": 0, "n_turns": 7, "n_img": 0, "chars": 5097, "pred": "4", "gold": "5", "qsub": "counting"}
+{"qid": "q_0fa108bc", "cond": "ev_session_API", "score": 0, "n_turns": 73, "n_img": 7, "chars": 79937, "pred": "4", "gold": "5", "qsub": "counting"}
+{"qid": "q_0fa108bc", "cond": "full_API", "score": 0, "n_turns": 116, "n_img": 12, "chars": 120211, "pred": "4", "gold": "5", "qsub": "counting"}

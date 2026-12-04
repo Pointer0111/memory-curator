@@ -1,0 +1,117 @@
+﻿== question_type / question_subtype ==
+  answer_refusal             answer_refusal             90  11.4%
+  information_extraction     previnfo                  126  16.0%
+  information_extraction     entity                    120  15.2%
+  knowledge_update           knowledge_update          116  14.7%
+  multi_session_reasoning    arithmetic                 50  6.3%
+  multi_session_reasoning    entity_resolution          47  6.0%
+  multi_session_reasoning    counting                   46  5.8%
+  temporal_reasoning         duration_comparison        91  11.5%
+  temporal_reasoning         temporal_info_extraction   79  10.0%
+  temporal_reasoning         order_ranking              24  3.0%
+  子类型总数: 10
+
+== 证据标注交叉核对（按题型）==
+
+  [multi_session_reasoning] n=143
+    answer_session_ids 不在 haystack 中的次数: 0
+    证据会话内没有 has_answer 轮的会话数: 0
+    证据轮(has_answer ∧ 属于 answer_session): 共 801，每题均值 5.60
+    全部 has_answer 轮(未按会话过滤): 共 1333，每题均值 9.32  → 不过滤会多出 0.7 倍
+    含图片的证据轮: 79；有图片证据的问题: 79/143 = 55.2%
+    证据轮图片目录: needle_images=79  haystack_images=0
+    有图证据且答案不在证据文本中的问题: 57/143 = 39.9%
+    非证据轮里的图片(干扰图): 共 1674，每题均值 11.7
+
+  [temporal_reasoning] n=194
+    answer_session_ids 不在 haystack 中的次数: 0
+    证据会话内没有 has_answer 轮的会话数: 0
+    证据轮(has_answer ∧ 属于 answer_session): 共 634，每题均值 3.27
+    全部 has_answer 轮(未按会话过滤): 共 1652，每题均值 8.52  → 不过滤会多出 1.6 倍
+    含图片的证据轮: 194；有图片证据的问题: 194/194 = 100.0%
+    证据轮图片目录: needle_images=194  haystack_images=0
+    有图证据且答案不在证据文本中的问题: 103/194 = 53.1%
+    非证据轮里的图片(干扰图): 共 2351，每题均值 12.1
+
+  [knowledge_update] n=116
+    answer_session_ids 不在 haystack 中的次数: 0
+    证据会话内没有 has_answer 轮的会话数: 0
+    证据轮(has_answer ∧ 属于 answer_session): 共 464，每题均值 4.00
+    全部 has_answer 轮(未按会话过滤): 共 1026，每题均值 8.84  → 不过滤会多出 1.2 倍
+    含图片的证据轮: 384；有图片证据的问题: 115/116 = 99.1%
+    证据轮图片目录: needle_images=384  haystack_images=0
+    有图证据且答案不在证据文本中的问题: 2/116 = 1.7%
+    非证据轮里的图片(干扰图): 共 1394，每题均值 12.0
+
+  [information_extraction] n=246
+    answer_session_ids 不在 haystack 中的次数: 0
+    证据会话内没有 has_answer 轮的会话数: 0
+    证据轮(has_answer ∧ 属于 answer_session): 共 246，每题均值 1.00
+    全部 has_answer 轮(未按会话过滤): 共 1840，每题均值 7.48  → 不过滤会多出 6.5 倍
+    含图片的证据轮: 246；有图片证据的问题: 246/246 = 100.0%
+    证据轮图片目录: needle_images=120  haystack_images=129
+    有图证据且答案不在证据文本中的问题: 239/246 = 97.2%
+    非证据轮里的图片(干扰图): 共 2964，每题均值 12.0
+
+  [answer_refusal] n=90
+    answer_session_ids 不在 haystack 中的次数: 0
+    证据会话内没有 has_answer 轮的会话数: 0
+    证据轮(has_answer ∧ 属于 answer_session): 共 0，每题均值 0.00
+    全部 has_answer 轮(未按会话过滤): 共 0，每题均值 0.00  → 不过滤会多出 0.0 倍
+    含图片的证据轮: 0；有图片证据的问题: 0/90 = 0.0%
+    证据轮图片目录: needle_images=0  haystack_images=0
+    有图证据且答案不在证据文本中的问题: 0/90 = 0.0%
+    非证据轮里的图片(干扰图): 共 746，每题均值 8.3
+
+  合计「有图片证据」问题: 634/789 = 80.4%（论文口径 80.4%）
+
+== 精确证据样例 ==
+
+--- q_4106e113 [multi_session_reasoning/arithmetic]  Q: How much total have I spent on coffee makers? Answer with the exact amount (e.g., "$45.00") only.
+    answer='$260.00'  answer_session_ids=['sess_6a60a229', 'sess_425ef3c0', 'sess_77e68020', 'sess_eb706a71', 'sess_4a775052', 'sess_76eed403', 'sess_e75f5ef2', 'sess_27e88540']
+    [sess 0 (sess_6a60a229) turn 2 user] imgs=[]
+        'I’m definitely interested in both those things, especially how to phrase that first honest conversation without making it weird or heavy. The apps sound useful, but I think my biggest anxiety spike is … ow for El Clásico, it’s insanely crowded and loud, and I just checked my banking app between plays and saw that the Nespresso machine I bought last week did in fact hit my account for exactly $150.00.'
+    [sess 1 (sess_425ef3c0) turn 8 user] imgs=[]
+        'I’m definitely interested in examples, because I think the difference between a cue that feels natural and one that feels patronizing is probably pretty small in the middle of a game. I’d also like to … nking about random life stuff like the new toaster I just bought for around 60 bucks for my apartment. What are a few code words or subtle signals you’ve seen work really well across different sports?'
+    [sess 2 (sess_77e68020) turn 4 user] imgs=[]
+        'The way you broke down burr type and stepped adjustments makes this feel a lot more manageable instead of like I’m signing up for a whole new hobby. I’m definitely leaning toward something conical and … ut is which specific grinder models hit that sweet spot of good grind quality for pour-over/French press, reasonably quiet, and not insanely big or finicky—what would you suggest in that middle range?'
+    [sess 4 (sess_eb706a71) turn 4 user] imgs=[]
+        'That breakdown of screws, joints, and wear patterns makes me realize how much I usually just go with “vibe” instead of actually looking closely at how something’s built. I like the idea that weight an …  \n\nCould you walk me through a few more quick tells for different categories—like textiles, ceramics, or metal tools—so I can do a faster “is this actually old or just old-looking” scan in the moment?'
+    [sess 5 (sess_4a775052) turn 6 user] imgs=[]
+        'That breakdown already makes me rethink how I was mentally allocating money between the grinder and the machine, because I’d been assuming the “fun” part was the machine and the grinder was more of an … isn’t chasing ultra-nerdy perfection, what kind of rough price bands would you put on grinder vs. machine (like budget, mid, upper-mid), and at what point do upgrades start giving really tiny returns?'
+    [sess 8 (sess_76eed403) turn 2 user] imgs=['needle_images/b0e7529d3c01.jpg']
+        'I’m trying to get better about organizing my digital photos, but half the time I can’t remember why I even took certain pictures in the first place <image>. The game I’m watching has kind of hit a lul … nt, but now I’m staring at it with zero memory of what I meant to do with that photo. How do people usually keep track of the reasons behind their pictures so they’re not just random clutter later on?'
+    [sess 9 (sess_e75f5ef2) turn 10 user] imgs=[]
+        'I like how narrowly this is scoped to just the specific iPad and Tab S9 FE, because that’s the only way I seem to avoid spiraling into research on ten other “almost right” models. I’m realizing the ha … just pinged me during stoppage time to ask if I’d finally pulled the trigger on an air fryer, and I had to admit I’m still dragging my feet and watching for a genuinely solid discount before I commit.'
+    [sess 11 (sess_27e88540) turn 10 user] imgs=[]
+        'I like the idea of NSDR as a sort of “controlled drift” instead of a full nap, especially on those days when I’m tired but also kind of jittery and overfocused. I’m curious how the after-effect actual … one of my new machines to try to sober up a bit. How would you suggest timing NSDR versus a short nap on a day like that if I’m also juggling late-night caffeine and a normal workday the next morning?'
+
+--- q_02a2a7ab [knowledge_update/knowledge_update]  Q: What do I treat as my must-have now that I plan my meals around it? Answer with only the name or phrase, no explanation.
+    answer='brioche'  answer_session_ids=['sess_e6f3934c', 'sess_1bb6f875', 'sess_3dc49aec', 'sess_db04d438']
+    [sess 1 (sess_e6f3934c) turn 6 user] imgs=['needle_images/52863df4ac95.jpg']
+        'I think this is exactly why certain “extras” end up changing how I think about a whole meal, especially when the main is simple and steady. Sometimes I can’t tell whether I’m actually enjoying the con … re’s a photo of a baguette <image>, and I’m curious how you’d analyze bread like this in the same framework—when does it stay a supporting element, and when does it become the thing you remember most?'
+    [sess 3 (sess_1bb6f875) turn 2 user] imgs=['needle_images/0b7c3d0bfd71.jpg']
+        'I’ve been getting weirdly fixated on specialty bakery finds lately, and it’s turning into a whole thing. Here’s a photo of a challah <image>, because this is the one I can’t stop thinking about. At so … , and I started buying it pretty much any time I had the chance. Can you help me figure out why certain bakery items suddenly become all I want, and maybe what makes challah so specifically appealing?'
+    [sess 4 (sess_3dc49aec) turn 10 user] imgs=['needle_images/40feb84c8ab8.jpg']
+        "I like the idea of things I can do entirely in my head, because on rough nights even tiny movements feel like too much and I don't want anything that turns into a whole routine. Could you give me one  …  and easy. I actually have a picture of the sourdough loaf <image>, and I'm curious what a few very low-effort ways to turn that into a soothing evening snack might be when my stomach feels sensitive."
+    [sess 9 (sess_db04d438) turn 8 user] imgs=['needle_images/ff05afe67da7.jpg']
+        'I’m trying to design my weekly menus around one dependable centerpiece instead of planning every meal from scratch. Here’s a photo of the brioche <image> I keep coming back to, because it somehow work … ery golden loaf has become my nonnegotiable staple, and I sort out the rest of the week around it. Could you help me think through a few menu ideas that make the most of it without feeling repetitive?'
+
+--- q_ea6cbb9c [information_extraction/previnfo]  Q: Where on the sign is the photo of the mountains located? Answer with a short phrase only, no explanation.
+    answer='In the bottom right corner'  answer_session_ids=['sess_8308ec3c']
+    [sess 5 (sess_8308ec3c) turn 10 user] imgs=['haystack_images/9d751ed366d5.jpg']
+        "Yeah, that breakdown for Luna's course totally works for me. Speaking of maps and layouts, I'm at a trailhead getting ready for an evening walk—mind helping me read this kiosk map? <image> From the layout alone, can you tell if these routes are mostly color‑coded loops or out‑and‑backs, where water/restrooms tend to cluster, and which trails look shaded vs exposed?"
+
+== 每题：answer_session 内 has_answer 轮数 vs 会话外 has_answer 轮数（前 12 题）==
+  q_4106e113 multi_session_ sessions=12  answer_sessions= 8  evidence_turns= 8  distractor_has_answer_turns= 2
+  q_a350fb7d multi_session_ sessions=11  answer_sessions= 8  evidence_turns= 8  distractor_has_answer_turns= 2
+  q_32db3de4 multi_session_ sessions=13  answer_sessions= 8  evidence_turns= 8  distractor_has_answer_turns= 3
+  q_2dbd6082 multi_session_ sessions=11  answer_sessions= 8  evidence_turns= 8  distractor_has_answer_turns= 2
+  q_cc5afaeb multi_session_ sessions=12  answer_sessions= 8  evidence_turns= 8  distractor_has_answer_turns= 1
+  q_c4c1e50e multi_session_ sessions=13  answer_sessions= 8  evidence_turns= 8  distractor_has_answer_turns= 2
+  q_ffdd3055 multi_session_ sessions=11  answer_sessions= 7  evidence_turns= 7  distractor_has_answer_turns= 3
+  q_12ba35ff multi_session_ sessions=13  answer_sessions= 8  evidence_turns= 8  distractor_has_answer_turns= 3
+  q_6ce13646 multi_session_ sessions=11  answer_sessions= 8  evidence_turns= 8  distractor_has_answer_turns= 1
+  q_a7bf0234 multi_session_ sessions=13  answer_sessions= 8  evidence_turns= 8  distractor_has_answer_turns= 3
+  q_b18611e9 multi_session_ sessions=12  answer_sessions= 8  evidence_turns= 8  distractor_has_answer_turns= 3
+  q_6dcfdc3e multi_session_ sessions=12  answer_sessions= 8  evidence_turns= 8  distractor_has_answer_turns= 3
