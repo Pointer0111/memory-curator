@@ -4,3 +4,7 @@ data/
 .env
 __pycache__/
 *.pyc
+
+multimodal/data/
+multimodal/refs/memlens/*.html
+multimodal/refs/memlens/*.txt
